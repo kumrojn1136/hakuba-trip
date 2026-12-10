@@ -35,6 +35,7 @@ a,button,.pin{touch-action:manipulation}details>summary::-webkit-details-marker{
 .big{font-family:Kanit,sans-serif;font-size:clamp(28px,6vw,42px);line-height:1.05;color:var(--red);white-space:nowrap}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .tl li.spl{display:block}.splh{margin-bottom:8px}.splh b{display:inline!important}.split{display:grid;grid-template-columns:1fr 1fr;gap:8px}.col{background:light-dark(#f3f6fa,#1b2433);border-radius:12px;padding:8px}.colh{font-family:Kanit,sans-serif;font-weight:600;font-size:15px;margin-bottom:4px}.tl.sub li{display:block;padding:6px 0}.tl.sub time{font-size:13px;display:block}.tl.sub .opts{padding-left:16px}.tl.sub .opts li{font-size:14px}.tl.sub .chip{display:none}.tl.sub .pr,.tl.sub .nw{white-space:normal}.col{padding:8px 6px}.tl.sub .opts{padding-left:14px}
+section.band,footer.band{content-visibility:auto;contain-intrinsic-size:auto 400px}details.day,details.sec,.tl>li{contain:layout style}
 </style>
 </head>
 <body>
@@ -93,7 +94,7 @@ a,button,.pin{touch-action:manipulation}details>summary::-webkit-details-marker{
 <a href="#plan">แผนรายวัน</a><a href="#money">งบที่พัก</a><a href="#book">ต้องจอง</a><a href="#stay">ที่พัก</a><a href="#drive">การเดินทาง</a><a href="#gear">ลิฟต์ + เช่าของ</a><a href="#food">อาหาร</a><a href="#other">อื่นๆ</a><a href="#todo">เช็กลิสต์</a>
 </nav>
 <style>
-.days{display:grid;gap:10px}
+.days{display:block}.days>details.day+details.day{margin-top:10px}
 details.day{padding:0;display:block}details.day>summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;min-height:56px}
 details.day>summary::after{content:"+";font:600 22px/1 -apple-system,system-ui,sans-serif;color:var(--red)}details.day[open]>summary::after{content:"−"}
 .dn{font:600 30px/1 Kanit,sans-serif;color:var(--red);min-width:36px;text-align:center}
@@ -101,7 +102,7 @@ details.day .tl{padding:0 16px 6px}
 .routebtn{display:flex;align-items:center;justify-content:center;min-height:44px;margin:4px 16px 14px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;font-size:15px;text-align:center;padding:0 12px}
 .it>summary{padding:2px 0}.it>summary::after{content:" ›";color:var(--mut)}.it[open]>summary::after{content:" ⌄"}
 .it small,.it .map{margin-left:2px}
-.opts{margin:6px 0 4px;padding-left:20px;display:grid;gap:6px}.tl .opts li{display:list-item;border:0;padding:0;font-size:15px}.tl .opts b{display:inline}.opts small{display:block}.pk{display:block!important;color:light-dark(#1f5fa8,#7db4f0)!important;font-weight:600}.lk{display:flex;flex-wrap:wrap;gap:2px 14px;margin:2px 0}.lk a{font-size:14px;font-weight:700;color:#d9381e;text-decoration:none;padding:3px 0}.bk{display:inline-block;font-size:11px;font-weight:700;color:light-dark(#c2361c,#ff9b87);background:light-dark(#fdeae6,#3a1d1a);border-radius:99px;padding:0 6px;vertical-align:2px;white-space:nowrap}.bk.ok{color:light-dark(#1d6b45,#8fe0b0);background:light-dark(#dff3e6,#1c3a2a)}.bk.no{color:var(--mut);background:var(--soft);font-weight:600}.pr{display:inline-block;font-size:12px;font-weight:700;color:light-dark(#1d5e36,#8fe0b0);background:light-dark(#dff3e6,#1c3a2a);border-radius:99px;padding:0 8px;vertical-align:1px;white-space:nowrap}.rec{display:inline-block;font-size:12px;font-weight:700;color:#7a4b00;background:#ffe08a;border-radius:99px;padding:0 8px;margin-right:4px;vertical-align:1px}.opts .map{padding:2px 0}
+.opts{margin:6px 0 4px;padding-left:20px;display:block}.opts>li+li{margin-top:6px}.tl .opts li{display:list-item;border:0;padding:0;font-size:15px}.tl .opts b{display:inline}.opts small{display:block}.pk{display:block!important;color:light-dark(#1f5fa8,#7db4f0)!important;font-weight:600}.lk{display:flex;flex-wrap:wrap;gap:2px 14px;margin:2px 0}.lk a{font-size:14px;font-weight:700;color:#d9381e;text-decoration:none;padding:3px 0}.bk{display:inline-block;font-size:11px;font-weight:700;color:light-dark(#c2361c,#ff9b87);background:light-dark(#fdeae6,#3a1d1a);border-radius:99px;padding:0 6px;vertical-align:2px;white-space:nowrap}.bk.ok{color:light-dark(#1d6b45,#8fe0b0);background:light-dark(#dff3e6,#1c3a2a)}.bk.no{color:var(--mut);background:var(--soft);font-weight:600}.pr{display:inline-block;font-size:12px;font-weight:700;color:light-dark(#1d5e36,#8fe0b0);background:light-dark(#dff3e6,#1c3a2a);border-radius:99px;padding:0 8px;vertical-align:1px;white-space:nowrap}.rec{display:inline-block;font-size:12px;font-weight:700;color:#7a4b00;background:#ffe08a;border-radius:99px;padding:0 8px;margin-right:4px;vertical-align:1px}.opts .map{padding:2px 0}
 .day{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px}
 .day .tag{font-family:Kanit,sans-serif}
 .day .tag b{display:block;font-size:30px;line-height:1;color:var(--red)}
@@ -301,7 +302,7 @@ td.n{text-align:right;white-space:nowrap}
 .shops{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:10px}
 </style>
 <section class="band" id="food" style="background:var(--soft)"><div class="wrap">
-<details class="sec"><summary><h2>🍜 อาหาร</h2><span class="note">ทำเองเป็นหลัก · ร้านแนะนำพร้อมเบอร์โทร</span></summary>
+<details class="sec"><summary><h2>🍜 อาหาร</h2><span class="note">กินข้างนอกทุกมื้อ · ร้านเด็ดส่วนใหญ่ไม่ต้องจอง</span></summary>
 <p>กินข้างนอกทุกมื้อ ตัวเลือกร้านอยู่ในสตอรี่ทริปแต่ละมื้อ</p>
 <div class="shops" id="shops"></div>
 <h3 style="margin:20px 0 6px">ร้านแนะนำ (ต้องจอง กลุ่ม 8 คน)</h3>
