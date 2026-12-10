@@ -37,6 +37,7 @@ a,button,.pin{touch-action:manipulation}details>summary::-webkit-details-marker{
 .tl li.spl{display:block}.splh{margin-bottom:8px}.splh b{display:inline!important}.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.col{background:light-dark(#f3f6fa,#1b2433);border-radius:12px;padding:8px}.colh{font-family:Kanit,sans-serif;font-weight:600;font-size:15px;margin-bottom:4px}.tl.sub li{display:block;padding:6px 0}.tl.sub time{font-size:13px;display:block}.tl.sub .opts{padding-left:16px}.tl.sub .opts li{font-size:14px}.tl.sub .chip{display:none}.tl.sub .pr,.tl.sub .nw{white-space:normal}.col{padding:8px 6px}.tl.sub .opts{padding-left:14px}
 section.band,footer.band{content-visibility:auto;contain-intrinsic-size:auto 400px}details.day,details.sec,.tl>li{contain:layout style}
 @media(max-width:600px){.split>.col:last-child:nth-child(odd){grid-column:1/-1}}
+.moreall>summary.morebtn{display:block;max-width:1100px;margin:8px auto 24px;width:calc(100% - 2*max(5vw,16px));text-align:center;padding:14px 16px;border-radius:14px;background:var(--ink);color:var(--bg);font:600 18px Kanit,sans-serif;min-height:0}.moreall>summary.morebtn small{display:block;font:400 13px -apple-system,system-ui,sans-serif;opacity:.8;margin-top:2px}.moreall>summary.morebtn::after{content:none}.moreall[open]>summary.morebtn{margin-bottom:8px}.moreall[open]>summary.morebtn::before{content:'▲ ซ่อน · '}
 </style>
 </head>
 <body>
@@ -129,6 +130,7 @@ details.day .tl{padding:0 16px 6px}
 .alert{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;background:light-dark(#fff1ee,#3a1d1a);border:1px solid light-dark(#f4c3b9,#6b2f27);border-radius:14px;padding:14px 16px}
 .alert .dot{width:12px;height:12px;border-radius:50%;background:var(--red);margin-top:7px}
 </style>
+<details class="moreall" id="more"><summary class="morebtn">📂 ข้อมูลเพิ่มเติม <small>งบ · ต้องจอง · ที่พัก · เดินทาง · เช่าของ · อาหาร · เช็กลิสต์</small></summary>
 <section class="band" style="padding-bottom:0"><div class="wrap">
 <div class="card" id="money" style="margin-bottom:16px">
 <h2 style="margin-bottom:6px">💰 งบที่พัก</h2>
@@ -337,6 +339,7 @@ td.n{text-align:right;white-space:nowrap}
 <p class="note">การติ๊กจะจำไว้ในเบราว์เซอร์ของเครื่องนี้เท่านั้น</p>
 </details></div></section>
 
+</details>
 <footer class="band note" style="text-align:center">แผนทริปฮาคุบะ · ปรับล่าสุด 11 ธ.ค. 2026 · เปลี่ยนที่พักเป็น Reposer</footer>
 
 <script>
@@ -444,6 +447,8 @@ L.forEach(l=>document.getElementById(l[1]).addEventListener('change',e=>{const k
 for(const c of document.querySelectorAll('.stack td')){const tb=c.closest('table');c.dataset.l=tb.rows[0].cells[c.cellIndex]?.textContent||''}
 
 document.getElementById('copyjp').addEventListener('click',async()=>{const s=document.getElementById('copied');try{await navigator.clipboard.writeText(document.getElementById('jpmsg').textContent);s.textContent='คัดลอกแล้ว'}catch(e){s.textContent='คัดลอกไม่ได้ ให้กดค้างที่ข้อความแล้วคัดลอกเอง'}});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const t=document.querySelector(a.getAttribute('href'));const m=document.getElementById('more');if(t&&m&&m.contains(t)&&!m.open)m.open=true}));
+if(location.hash){const t=document.querySelector(location.hash);const m=document.getElementById('more');if(t&&m&&m.contains(t))m.open=true}
 }
 </script>
 </body>
