@@ -89,7 +89,7 @@ a,button,.pin{touch-action:manipulation}details>summary::-webkit-details-marker{
 @media(min-width:900px){.navlinks{position:sticky;top:0;z-index:5;background:var(--bg);padding-bottom:10px}}
 </style>
 <nav class="navlinks scroll" aria-label="สารบัญ">
-<a href="#plan">แผนรายวัน</a><a href="#money">สรุปงบ</a><a href="#book">ต้องจอง</a><a href="#stay">ที่พัก</a><a href="#drive">การเดินทาง</a><a href="#gear">ลิฟต์ + เช่าของ</a><a href="#food">อาหาร</a><a href="#other">อื่นๆ</a><a href="#todo">เช็กลิสต์</a>
+<a href="#plan">แผนรายวัน</a><a href="#money">งบที่พัก</a><a href="#book">ต้องจอง</a><a href="#stay">ที่พัก</a><a href="#drive">การเดินทาง</a><a href="#gear">ลิฟต์ + เช่าของ</a><a href="#food">อาหาร</a><a href="#other">อื่นๆ</a><a href="#todo">เช็กลิสต์</a>
 </nav>
 <style>
 .days{display:grid;gap:10px}
@@ -128,12 +128,13 @@ details.day .tl{padding:0 16px 6px}
 </style>
 <section class="band" style="padding-bottom:0"><div class="wrap">
 <div class="card" id="money" style="margin-bottom:16px">
-<h2 style="margin-bottom:6px">💰 สรุปงบต่อคน (6 คนแรก)</h2>
+<h2 style="margin-bottom:6px">💰 งบที่พัก</h2>
 <div style="display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline">
-<div><div class="big">¥70,000–95,000</div><div class="note">ค่าใช้จ่ายในญี่ปุ่น (ประมาณ)</div></div>
-<div><div class="big">+ ฿6,790</div><div class="note">ค่าที่พัก (2 คนที่ตามมา ฿4,720)</div></div>
+<div><div class="big">฿6,790</div><div class="note">ต่อคน · 6 คนแรก (3 คืน)</div></div>
+<div><div class="big">฿4,720</div><div class="note">ต่อคน · 2 คนที่ตามมา (2 คืน)</div></div>
 </div>
-<details class="more" style="margin-top:8px"><summary>ดูรายการค่าใช้จ่าย</summary>
+<p class="note" style="margin:6px 0 0">รวม ฿50,174 · 5–6 ม.ค. ฿12,400 (6 คน) + 6–8 ม.ค. ฿18,887 × 2 คืน (8 คน)</p>
+<details class="more" style="margin-top:8px"><summary>ดูค่าใช้จ่ายอื่นในญี่ปุ่น (~¥70,000–95,000/คน)</summary>
 <table class="stack" style="margin-top:6px">
 <thead><tr><th>รายการ</th><th>ต่อคน (เยน)</th><th>หมายเหตุ</th></tr></thead>
 <tbody id="tsum"></tbody>
