@@ -6,7 +6,7 @@
 <title>ทริปสโนบอร์ดฮาคุบะ 5–8 ม.ค. 2027</title>
 <meta name="claude:search" content="แผนทริปสโนบอร์ดฮาคุบะ ญี่ปุ่น 4 วัน 3 คืน สำหรับกลุ่ม 8 คน รวมสรุปงบต่อคน ที่พักวิลลา เส้นทางขับรถจากคานางาวะ จุดแวะเที่ยว ราคาตั๋วลิฟต์ ร้านเช่าอุปกรณ์ ร้านอาหารพร้อมเบอร์โทรจอง และเช็กลิสต์ที่ติ๊กได้ หน้าตาเหมือนตั๋วลิฟต์สกีกับแผนที่เส้นทางบนภูเขาหิมะ">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 /* VOICE: crisp, outdoorsy, practical — a group trip sheet you check on your phone.
    IDEA: a ski lift ticket + trail-map sign: snow white, night-blue, trail-marker red.
@@ -28,7 +28,7 @@ details>summary{list-style:none;cursor:pointer;touch-action:manipulation;-webkit
 a,button,.pin{touch-action:manipulation}details>summary::-webkit-details-marker{display:none}
 .sec>summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;padding:6px 0;min-height:44px}
 .sec>summary h2{margin:0}.sec>summary .note{flex:1 1 200px}
-.sec>summary::after,.more>summary::after{content:"＋";margin-left:auto;font:600 20px Kanit,sans-serif;color:var(--red)}
+.sec>summary::after,.more>summary::after{content:"+";margin-left:auto;font:600 22px/1 -apple-system,system-ui,sans-serif;color:var(--red)}
 .sec[open]>summary::after,.more[open]>summary::after{content:"−"}
 .sec[open]>summary{margin-bottom:12px}
 .more>summary{display:flex;gap:8px;align-items:center;font-weight:600;color:var(--blue);min-height:40px}
@@ -95,7 +95,7 @@ a,button,.pin{touch-action:manipulation}details>summary::-webkit-details-marker{
 <style>
 .days{display:grid;gap:10px}
 details.day{padding:0;display:block}details.day>summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;min-height:56px}
-details.day>summary::after{content:"＋";font:600 20px Kanit,sans-serif;color:var(--red)}details.day[open]>summary::after{content:"−"}
+details.day>summary::after{content:"+";font:600 22px/1 -apple-system,system-ui,sans-serif;color:var(--red)}details.day[open]>summary::after{content:"−"}
 .dn{font:600 30px/1 Kanit,sans-serif;color:var(--red);min-width:36px;text-align:center}
 details.day .tl{padding:0 16px 6px}
 .routebtn{display:flex;align-items:center;justify-content:center;min-height:44px;margin:4px 16px 14px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;font-size:15px;text-align:center;padding:0 12px}
@@ -394,7 +394,10 @@ const BODIES=[];
 const RI=([a,c,b,sx,q])=>{if(c==='split')return `<li class="spl"><div class="splh"><time>${a}</time> <b>${b}</b>${sx?`<small>${sx}</small>`:''}</div><div class="split">${q.map(([lab,its])=>`<div class="col"><div class="colh">${lab}</div><ul class="tl sub">${its.map(RI).join('')}</ul></div>`).join('')}</div></li>`;const opt=Array.isArray(q)?q:null;if(opt)q='';const head=`<span class="chip c-${c}">${{drive:'🚗 ขับรถ',trip:'📸 เที่ยว',gear:'🎿 เช่าของ',ski:'🏂 เล่น',food:'🍽️ กิน',shop:'🛒 ซื้อของ',rest:'🛏️ พัก'}[c]}</span>${ICON(b)?ICON(b)+' ':''}${b}${BKI[b]?' '+BK(BKI[b]):''}`;const body=(sx?`<small>${sx}</small>`:'')+PK(b)+LNK(b)+(opt?`<ol class="opts">${opt.map(o=>`<li><b>${EMO(o[0])!=='🍽️'?EMO(o[0]):EMO(o[1])} ${o[0].replace(' (แนะนำ)','')}</b>${o[0].includes('(แนะนำ)')?' <span class="rec">⭐ แนะนำ</span>':''}${PR(o[0])?` <span class="pr">${PR(o[0])}</span>`:''}${BKO[o[0].replace(' (แนะนำ)','')]?' '+BK(BKO[o[0].replace(' (แนะนำ)','')]):''} ${o[2]!=='—'?`<span class="nw mut">🕒 ${o[2]}</span>`:''}<small>${o[1]}</small>${o[3]?`<a class="map" href="${M(o[3])}" target="_blank" rel="noopener">See map ↗</a>`:''}${PK(o[0])}${LNK(o[0].replace(' (แนะนำ)',''))}</li>`).join('')}</ol>`:'')+(q?`<a class="map" href="${M(q)}" target="_blank" rel="noopener">See map ↗</a>`:'');return `<li><time>${a}</time>${body?`<details class="it" data-b="${BODIES.push(body)-1}"><summary>${head}</summary></details>`:`<div class="it0">${head}</div>`}</li>`};
 document.getElementById('days').innerHTML=days.map((x,k)=>`<details class="day card"${k===0?' open':''}><summary><span class="dn">${x.d}</span><span><b>${x.w}</b> · ${x.t}<small class="note" style="display:block">${x.i.length} รายการ · แตะเพื่อ${k===0?'ย่อ':'ดู'}</small></span></summary><ul class="tl">${x.i.map(RI).join('')}</ul><a class="routebtn" href="${R(ROUTES[k])}" target="_blank" rel="noopener">เปิดหมุดและเส้นทางวันนี้ใน Google Maps ↗</a></details>`).join('');
 
-document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('it')&&d.open&&!d.dataset.done){d.insertAdjacentHTML('beforeend',BODIES[+d.dataset.b]);d.dataset.done='1'}},true);
+const FILL=d=>{if(!d.dataset.done){d.dataset.done='1';d.insertAdjacentHTML('beforeend',BODIES[+d.dataset.b])}};
+document.addEventListener('click',e=>{const sm=e.target.closest&&e.target.closest('summary');if(sm&&sm.parentElement.classList.contains('it'))FILL(sm.parentElement)},true);
+document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('it')&&d.open)FILL(d)},true);
+{const q=[...document.querySelectorAll('details.it:not([data-done])')];const idle=window.requestIdleCallback||(f=>setTimeout(()=>f({timeRemaining:()=>8}),60));const step=dl=>{while(q.length&&dl.timeRemaining()>2)FILL(q.shift());if(q.length)idle(step)};setTimeout(()=>idle(step),1200)}
 
 
 const cost=[["รถตู้ 4WD 1 คัน (แนะนำ)","13,000–16,000","~13,000 (บัส)","ถูกสุด มีรถใช้ทั้งทริป ต้องขับบนหิมะเป็น"],["รถเล็ก 2 คัน (C2)","~20,000","~13,000 (บัส)","แก้ booking เดิมได้ แต่ต้องมีคนขับ 2 คน"],["บัสตรงชินจูกุ–ฮาคุบะ","14,000–15,000","14,000–15,000","ไม่ต้องขับ ปลอดภัยสุด แต่อยู่ฮาคุบะไม่มีรถ"],["ชินคันเซน + บัส","~23,600","~23,600","เร็ว ตรงเวลา แต่แพงสุดและเปลี่ยนรถหลายต่อ"]];
