@@ -40,6 +40,8 @@ section.band,footer.band{content-visibility:auto;contain-intrinsic-size:auto 400
 .moreall>summary.morebtn{display:block;max-width:1100px;margin:8px auto 24px;width:calc(100% - 2*max(5vw,16px));text-align:center;padding:14px 16px;border-radius:14px;background:var(--ink);color:var(--bg);font:600 18px Kanit,sans-serif;min-height:0}.moreall>summary.morebtn small{display:block;font:400 13px -apple-system,system-ui,sans-serif;opacity:.8;margin-top:2px}.moreall>summary.morebtn::after{content:none}.moreall[open]>summary.morebtn{margin-bottom:8px}.moreall[open]>summary.morebtn::before{content:'▲ ซ่อน · '}
 ul.opts{list-style:disc}.opts li.grp{list-style:none;margin:12px 0 2px -20px;font:600 16px Kanit,sans-serif;color:var(--blue)}.opts li.grp small{display:inline!important;font:400 13px -apple-system,system-ui,sans-serif}
 .opts.skis{list-style:none;padding-left:0}.tl .opts.skis>li{position:relative;padding-left:44px!important;min-height:34px}.pick{position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;border:2px solid var(--blue);background:transparent;padding:0;margin:0;color:#fff;font:700 18px/1 -apple-system,system-ui,sans-serif;touch-action:manipulation;cursor:pointer}.pick::after{content:''}.pickLab{font-size:13px;color:var(--blue);font-weight:600}details.day[data-pick="iwatake"] .opts li[data-r]:not([data-r=""]):not([data-r="iwatake"]){display:none}details.day[data-pick="iwatake"] .pick[data-r="iwatake"]{background:var(--blue);color:#fff}details.day[data-pick="iwatake"] .pick[data-r="iwatake"]::after{content:'✓'}details.day[data-pick="iwatake"] .pickLab::after{content:' · Iwatake'}details.day[data-pick="happo"] .opts li[data-r]:not([data-r=""]):not([data-r="happo"]){display:none}details.day[data-pick="happo"] .pick[data-r="happo"]{background:var(--blue);color:#fff}details.day[data-pick="happo"] .pick[data-r="happo"]::after{content:'✓'}details.day[data-pick="happo"] .pickLab::after{content:' · Happo-One'}details.day[data-pick="tsugaike"] .opts li[data-r]:not([data-r=""]):not([data-r="tsugaike"]){display:none}details.day[data-pick="tsugaike"] .pick[data-r="tsugaike"]{background:var(--blue);color:#fff}details.day[data-pick="tsugaike"] .pick[data-r="tsugaike"]::after{content:'✓'}details.day[data-pick="tsugaike"] .pickLab::after{content:' · Tsugaike'}details.day[data-pick="goryu"] .opts li[data-r]:not([data-r=""]):not([data-r="goryu"]){display:none}details.day[data-pick="goryu"] .pick[data-r="goryu"]{background:var(--blue);color:#fff}details.day[data-pick="goryu"] .pick[data-r="goryu"]::after{content:'✓'}details.day[data-pick="goryu"] .pickLab::after{content:' · Goryu / 47'}details.day[data-pick="cortina"] .opts li[data-r]:not([data-r=""]):not([data-r="cortina"]){display:none}details.day[data-pick="cortina"] .pick[data-r="cortina"]{background:var(--blue);color:#fff}details.day[data-pick="cortina"] .pick[data-r="cortina"]::after{content:'✓'}details.day[data-pick="cortina"] .pickLab::after{content:' · Cortina'}
+ul.bul{margin:4px 0 6px;padding-left:20px}ul.bul li{margin:3px 0}
+table.cmp{width:100%;border-collapse:collapse;font-size:14px;margin-top:4px}table.cmp th,table.cmp td{padding:7px 4px;border-bottom:1px solid rgba(127,127,127,.25);text-align:left;vertical-align:top}table.cmp th{font-size:13px;opacity:.8}table.cmp td:first-child{width:30%}table.cmp td{white-space:normal!important}table.cmp small{opacity:.7;font-size:12px}
 </style>
 </head>
 <body>
@@ -146,6 +148,38 @@ details.day .tl{padding:0 16px 6px}
 <tbody id="tsum"></tbody>
 </table>
 <p class="note">ยังไม่รวมตั๋วเครื่องบิน ประกันเดินทาง และของฝาก · ค่าลิฟต์อิงราคาซีซั่น 2026–27 ส่วนรายการอื่นเป็นค่าประมาณ</p>
+</details>
+<details class="more" style="margin-top:8px"><summary>⚖️ เปรียบเทียบราคาที่พัก + ค่าเดินทาง (มีรถ vs ไม่มีรถ)</summary>
+<p class="note" style="margin:6px 0">4 วัน 3 คืน · ต่อคน · ค่ารถคิดเต็มราคา (ไม่รวมส่วนลด 特割GO!) · ¥1 ≈ ฿0.20</p>
+<table class="cmp">
+<thead><tr><th>รายการ</th><th>🚗 มีรถ</th><th>🚄 ไม่มีรถ</th></tr></thead>
+<tbody>
+<tr><td>ที่พัก 3 คืน</td><td class="n">฿6,999<br><small>2,333×3</small></td><td class="n">฿8,250<br><small>2,750×3</small></td></tr>
+<tr><td>ค่าเช่ารถ</td><td class="n">฿2,000–2,800</td><td class="n">–</td></tr>
+<tr><td>ทางด่วน + น้ำมัน</td><td class="n">฿1,000–1,100</td><td class="n">–</td></tr>
+<tr><td>ชินคันเซน + บัส ไป-กลับ</td><td class="n">–</td><td class="n">฿5,100</td></tr>
+<tr><td>เดินทางในฮาคุบะ</td><td class="n">รวมแล้ว</td><td class="n">฿600–1,000<br><small>แท็กซี่/บัส</small></td></tr>
+<tr><td><b>รวมต่อคน</b></td><td class="n"><b>~฿10,000–10,900</b></td><td class="n"><b>~฿14,000–14,400</b></td></tr>
+<tr><td><b>รวม 8 คน</b></td><td class="n">~฿80,000–87,000</td><td class="n">~฿112,000–115,000</td></tr>
+</tbody></table>
+<p style="margin:8px 0 4px"><b>🚗 มีรถถูกกว่า ~฿3,500–4,300/คน</b> (ทั้งกลุ่มประหยัด ~฿27,000–35,000)</p>
+<p style="margin:10px 0 4px"><b>ข้อดีของการมีรถ</b></p>
+<ul class="bul">
+<li><b>วิลลาอยู่แยกจากตึกโรงแรม ~5 นาทีขับรถ</b> มีรถไปมาได้ทันที ไม่ต้องรอแท็กซี่ (ช่วงมกราคมแท็กซี่ในฮาคุบะหายาก)</li>
+<li><b>เลือกลานได้อิสระทุกวัน</b> Iwatake, Happo, Tsugaike, Goryu, Cortina ขับ 10–30 นาที ไม่ต้องรอรถรับส่งตามรอบ</li>
+<li><b>ขนบอร์ด ชุด และกระเป๋าง่าย</b> โยนใส่รถได้เลย ไม่ต้องหิ้วต่อรถไฟ-บัสหลายทอด</li>
+<li><b>ขาไปแวะเที่ยวระหว่างทางได้</b> SA ทะเลสาบสุวะ ปราสาทมัตสึโมโตะ ไร่วาซาบิ</li>
+<li><b>ไปกินร้านไหนก็ได้</b> ร้านเด็ดหลายร้านอยู่คนละโซน (Echoland, Wadano, Kamishiro) ไปออนเซ็นกับซูเปอร์ได้ตามใจ</li>
+<li><b>วันสุดท้ายเล่นครึ่งวันได้</b> เก็บกระเป๋าไว้ในรถ เลิกเล่นแล้วขับกลับเลย</li>
+<li><b>เวลาเป็นของเรา</b> ไม่ต้องเร่งให้ทันรอบชินคันเซนหรือบัส (บัสฮาคุบะหน้าหนาวต้องจองรอบล่วงหน้า)</li>
+</ul>
+<p style="margin:10px 0 4px"><b>ข้อแลกของการมีรถ</b></p>
+<ul class="bul">
+<li>ต้องมีคนขับอย่างน้อย 2 คน มีใบขับขี่สากล (IDP) และขับบนหิมะได้</li>
+<li>ขับทางเดียวราว 5 ชม. (ชินคันเซน+บัสราว 3 ชม.)</li>
+<li>ต้องแก้ booking ให้เป็น 4WD + ยางหิมะ (スタッドレス)</li>
+</ul>
+<p class="note">ค่าเช่ารถ ทางด่วน และน้ำมันเป็นค่าประมาณ (ต่อคัน 4 วัน: เช่า ¥40,000–56,000 + ทางด่วน ~¥12,000 + น้ำมัน ~¥8,000–9,000) · ชินคันเซนโตเกียว–นากาโนะ ¥8,250 + บัส Alpico ¥3,500 ต่อเที่ยว + รถไฟ Shonandai–โตเกียว</p>
 </details>
 </div>
 <div class="card" id="book" style="margin-bottom:16px">
