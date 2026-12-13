@@ -33,6 +33,7 @@ a{color:#1f5fa8}
 .menu{display:flex;gap:6px;overflow-x:auto;padding:12px 0 4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .menu::-webkit-scrollbar{display:none}
 .menu button{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;color:var(--ink)}
+.tax{border:1px solid var(--line);border-radius:12px;background:#fcfdfe;margin:14px 0;padding:0 12px}.tax summary{cursor:pointer;font-weight:700;padding:12px 0;font-size:15px}.tax ol{margin:0 0 8px;padding-left:20px;font-size:13.5px;line-height:1.55}.tax li{margin:0 0 9px}.tax a{word-break:break-all}
 .note{background:#fff8e6;border:1px solid #f3dca8;border-radius:12px;padding:10px 12px;font-size:13px;margin:10px 0}
 .legend{font-size:12px;color:var(--sub);margin:6px 2px 10px}
 h2.sec{font-size:19px;margin:18px 2px 8px}
@@ -141,6 +142,20 @@ footer{font-size:11.5px;color:var(--sub);text-align:center;margin-top:20px}
 
 <button class="morebtn" id="moreBtn" aria-expanded="false">📂 ข้อมูลเพิ่มเติม</button>
 <div id="more"></div>
+
+<details class="tax" id="taxfree"><summary>🧾 ขั้นตอนขอคืนภาษี (Tax Free แบบใหม่ ตั้งแต่ 1 พ.ย. 2026)</summary>
+<p class="txt">จ่ายราคาเต็มที่ร้านก่อน → ศุลกากรยืนยันตอนออกนอกประเทศ → เงินคืนเข้าบัตร (ประมาณ 9% ของราคา หักค่าธรรมเนียมถ้าร้านเก็บ · เงินเข้าหลังกลับไทยแล้ว)</p>
+<ol>
+<li><b>ก่อนบิน — ลงทะเบียน Visit Japan Web</b><br>สมัคร + ใส่ข้อมูลพาสปอร์ต วันกลับทำเรื่องผ่านมือถือที่สนามบินชูบุได้ ไม่ต้องต่อคิวตู้ · เตรียมบัตรเครดิตไว้รับเงินคืน<br>👉 <a href="https://www.vjw.digital.go.jp/" target="_blank" rel="noopener">Visit Japan Web ↗</a></li>
+<li><b>ที่ร้าน — ยื่นพาสปอร์ต ขอ Tax Free</b><br>พาสปอร์ตตัวจริง (รูปถ่ายใช้ไม่ได้) · ร้านเดียววันเดียวรวม ¥5,000 ขึ้นไป (ก่อนภาษี) · ร้านคิดราคาเต็มก่อน</li>
+<li><b>ที่ร้าน — ลงทะเบียนวิธีรับเงินคืน</b><br>ทำตามที่ร้านบอก (กรอกบัตรเครดิต/สแกน QR) · ถามค่าธรรมเนียมก่อนจ่าย · ข้ามขั้นนี้ = ไม่ได้เงินคืน<br>💡 Don Quijote ไม่เก็บค่าธรรมเนียม · คูปองลดเพิ่ม: <a href="https://livejapan.com/en/in-tokyo/in-pref-other/in-pref-aichi/spot-lj0131473/" target="_blank" rel="noopener">Live Japan ↗</a></li>
+<li><b>ที่ร้าน — แยกใบเสร็จ ของกิน กับ ของใช้</b><br>ศุลกากรตรวจทีละใบเสร็จ ของหายแม้ชิ้นเดียว = ทั้งใบไม่ได้คืน · ขนมที่จะกินในญี่ปุ่นจ่ายแยกบิล · เก็บใบเสร็จทุกใบไว้ด้วยกัน</li>
+<li><b>ระหว่างทริป — ใช้ได้ แต่อย่าทิ้ง</b><br>ใส่เสื้อ/ชุดบอร์ด/รองเท้าได้ แต่ทุกชิ้นต้องติดตัวไปสนามบิน · ต้องออกนอกประเทศภายใน 90 วันนับจากวันซื้อ</li>
+<li><b>วันกลับ — ทำเรื่องก่อนโหลดกระเป๋า</b><br>มาสนามบินเร็วขึ้น 30–60 นาที · สแกนพาสปอร์ตที่ตู้คืนภาษีในโถงขาออก หรือทำผ่าน Visit Japan Web (ต่อ Wi-Fi ของระบบ) · ของทุกชิ้นต้องอยู่กับตัว (ใส่ไว้หรือในกระเป๋าที่ยังไม่โหลด) · <b>โหลดกระเป๋าแล้วทำไม่ได้</b></li>
+<li><b>ดูผล — เขียว = จบ · แดง = ให้เจ้าหน้าที่ตรวจ</b><br>เขียว: ไปโหลดกระเป๋าได้เลย · แดง: เอาของ+ใบเสร็จให้ศุลกากรตรวจ แล้วเงินคืนเข้าบัตรตามที่ลงทะเบียนไว้</li>
+</ol>
+<p class="txt">📚 ข้อมูลทางการ: <a href="https://www.customs.go.jp/kaigairyoko/taxrefund/jpn.htm" target="_blank" rel="noopener">ศุลกากรญี่ปุ่น (มีคู่มือหลายภาษา) ↗</a> · <a href="https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00023.html" target="_blank" rel="noopener">คำถามที่พบบ่อย (การท่องเที่ยวญี่ปุ่น) ↗</a></p>
+</details>
 
 <footer>อัปเดต 13 ธ.ค. 2026 · 28 ธ.ค. ช้อปนาโกย่า + 29–31 ธ.ค. ขับรถ · ที่พัก Tabino (29) + Milky House (30) · ราคา/เวลาเปิดเช็กจากเว็บทางการและเว็บท่องเที่ยว ณ วันที่ทำ — ช่วงปีใหม่ร้านอาจหยุดกะทันหัน เช็กอีกครั้งก่อนไป<br>เรต ¥1 ≈ ฿0.21 (ประมาณ, ธ.ค. 2026) · ไม่ใส่ MAPCODE เพราะหาแหล่งจริงไม่เจอ ใช้เบอร์โทร/ลิงก์แมพแทน</footer>
 </div>
