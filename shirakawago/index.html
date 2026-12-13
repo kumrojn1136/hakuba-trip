@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ทริปชิราคาวาโกะ + สโนบอร์ด 29–31 ธ.ค.</title>
+<meta name="theme-color" content="#1d3557">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@500&display=swap" media="print" onload="this.media='all'">
+<style>
+:root{--ink:#1b2533;--sub:#5b6676;--line:#e3e8ef;--bg:#f4f6f9;--card:#fff;--navy:#1d3557;--red:#c8323c;--snow:#eaf3fb;--gold:#b7791f;--green:#2f855a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Sukhumvit Set","Noto Sans Thai",system-ui,sans-serif}
+h1,h2,h3,.ttl{font-family:Mitr,-apple-system,"Sukhumvit Set",system-ui,sans-serif;font-weight:500;margin:0}
+a{color:#1f5fa8}
+.wrap{max-width:640px;margin:0 auto;padding:12px 12px 60px}
+/* ticket */
+.ticket{background:var(--navy);color:#fff;border-radius:16px;position:relative;overflow:hidden}
+.ticket .top{padding:16px 18px 12px}
+.ticket .kicker{font-size:12px;letter-spacing:.06em;opacity:.8}
+.ticket h1{font-size:26px;line-height:1.2;margin:4px 0 2px}
+.ticket .route{font-size:13px;opacity:.9}
+.ticket .tear{border-top:2px dashed rgba(255,255,255,.35);margin:0 14px;position:relative}
+.ticket .tear:before,.ticket .tear:after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:var(--bg)}
+.ticket .tear:before{left:-25px}.ticket .tear:after{right:-25px}
+.facts{display:flex;flex-wrap:wrap;padding:10px 12px 14px}
+.facts div{width:50%;padding:4px 6px}
+.facts b{display:block;font-size:16px}
+.facts span{font-size:11px;opacity:.75}
+/* menu */
+.menu{display:flex;gap:6px;overflow-x:auto;padding:12px 0 4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.menu::-webkit-scrollbar{display:none}
+.menu button{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;color:var(--ink)}
+.note{background:#fff8e6;border:1px solid #f3dca8;border-radius:12px;padding:10px 12px;font-size:13px;margin:10px 0}
+.legend{font-size:12px;color:var(--sub);margin:6px 2px 10px}
+h2.sec{font-size:19px;margin:18px 2px 8px}
+/* day */
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.dayhead{display:flex;align-items:center;width:100%;border:0;background:none;padding:12px 14px;text-align:left;font:inherit;color:inherit}
+.dayhead .dno{flex:0 0 auto;background:var(--snow);color:var(--navy);border-radius:10px;padding:4px 8px;font-size:12px;margin-right:10px;text-align:center;line-height:1.2}
+.dayhead .dno b{display:block;font-size:16px}
+.dayhead .dt{flex:1}
+.dayhead .dt .ttl{font-size:16px}
+.dayhead .dt small{color:var(--sub);font-size:12px}
+.chev{transition:transform .2s;color:var(--sub);margin-left:6px}
+.open>.dayhead .chev,.open>.ihead .chev{transform:rotate(90deg)}
+.daybody{display:none;padding:0 10px 10px}
+.open>.daybody{display:block}
+.item{border-left:2px solid var(--line);margin-left:22px;position:relative}
+.ihead{display:flex;align-items:center;width:100%;border:0;background:none;padding:8px 6px 8px 14px;text-align:left;font:inherit;color:inherit}
+.ihead:before{content:"";position:absolute;left:-6px;top:15px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--navy)}
+.ihead .tm{flex:0 0 48px;font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}
+.ihead .em{flex:0 0 26px;font-size:17px}
+.ihead .nm{flex:1;font-size:14.5px}
+.ibody{display:none;padding:0 4px 10px 14px}
+.item.open .ibody{display:block}
+.txt{font-size:13.5px;color:#334;margin:2px 0 8px}
+.opt{border:1px solid var(--line);border-radius:12px;padding:10px 11px;margin:8px 0;background:#fcfdfe}
+.opt.star{border-color:#f0c96a;background:#fffbef}
+.opt h4{margin:0 0 3px;font-size:14.5px}
+.opt p{margin:2px 0;font-size:13px}
+.opt .meta{color:var(--sub);font-size:12.5px}
+.tag{display:inline-block;font-size:11px;border-radius:6px;padding:1px 6px;margin-left:4px;vertical-align:1px;background:#eef1f5;color:#445}
+.tag.rec{background:#ffe9a8;color:#7a5200}
+.tag.need{background:#ffe1e1;color:#9b1c1c}
+.tag.ok{background:#e2f5ea;color:#1f6b43}
+.tag.warn{background:#fff1d6;color:#8a5a00}
+.links{margin-top:5px;font-size:12.5px}
+.links a{margin-right:10px;white-space:nowrap}
+.split{display:flex;gap:8px}
+.split>div{flex:1;min-width:0}
+.pick{display:block;font-size:13.5px;margin:6px 0;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.pick input{margin-right:8px;transform:scale(1.15)}
+/* more info */
+.morebtn{display:block;width:100%;margin:16px 0 8px;padding:14px;border-radius:14px;border:0;background:var(--navy);color:#fff;font:inherit;font-size:16px}
+#more{display:none}
+#more.show{display:block}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.box .ihead{padding:12px 14px}
+.box .ihead:before{display:none}
+.box .ihead .nm{font-family:Mitr,system-ui,sans-serif;font-size:16px}
+.box .ibody{padding:0 14px 14px}
+.box.open .ibody{display:block}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin:6px 0}
+th,td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+th{color:var(--sub);font-weight:600}
+td.r,th.r{text-align:right;white-space:nowrap}
+.tbl{overflow-x:auto}
+ul.clean{padding-left:18px;margin:6px 0}
+ul.clean li{margin:3px 0;font-size:13.5px}
+.chk{display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.chk input{margin-top:3px;transform:scale(1.2)}
+.chk.done span{color:#99a;text-decoration:line-through}
+.cmp{display:flex;gap:8px;margin:6px 0}
+.cmp>div{flex:1;border:1px solid var(--line);border-radius:10px;padding:8px;font-size:12.5px}
+.big{font-size:18px;font-weight:700}
+.jp{background:#f7f7f9;border-radius:10px;padding:10px;font-size:13px;white-space:pre-wrap}
+.cbtn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 10px;font:inherit;font-size:12.5px;margin:6px 0}
+footer{font-size:11.5px;color:var(--sub);text-align:center;margin-top:20px}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="ticket" id="top">
+  <div class="top">
+    <div class="kicker">✈︎ ทริปหิมะ · ไอจิ → กิฟุ ญี่ปุ่น</div>
+    <h1>ชิราคาวาโกะ + สโนบอร์ด</h1>
+    <div class="route">อันโจ → กุโจฮาจิมัง → ทาคายามะ → ลานสกีฮิรุกาโนะ → ชิราคาวาโกะ → อันโจ</div>
+  </div>
+  <div class="tear"></div>
+  <div class="facts">
+    <div><b>29–31 ธ.ค.</b><span>อ.–พฤ. 2026</span></div>
+    <div><b>3 วัน 2 คืน</b><span>ทาคายามะ 1 · ฮิรุกาโนะ 1</span></div>
+    <div><b>3 คน</b><span>มีมือใหม่ · รถเช่า 1 คัน</span></div>
+    <div><b>08:00 ออกจากอันโจ</b><span>รับรถ 三河安城</span></div>
+  </div>
+</header>
+
+<nav class="menu" aria-label="เมนูลัด">
+  <button data-go="story">🗓️ แผนรายวัน</button>
+  <button data-go="s-book">📌 ต้องจอง</button>
+  <button data-go="s-budget">💰 งบ</button>
+  <button data-go="s-hotel">🏠 ที่พัก</button>
+  <button data-go="s-drive">🚗 เดินทาง</button>
+  <button data-go="s-ski">🏂 ลิฟต์+เช่าของ</button>
+  <button data-go="s-food">🍜 อาหาร</button>
+  <button data-go="s-gift">🎁 ของฝาก</button>
+  <button data-go="s-etc">💡 อื่นๆ</button>
+  <button data-go="s-check">✅ เช็กลิสต์</button>
+</nav>
+
+<div class="note">⚠️ <b>ที่พักเลือกแล้ว (Tabino + Milky House) · รถเช่ายังไม่จอง</b> — รถที่มียางหิมะช่วงปีใหม่หมดเร็ว ดู “📌 ต้องจอง” · คืนก่อนออกเดินทางเช็กหิมะ/ปิดถนนที่ <a href="https://www.c-nexco.co.jp/" target="_blank" rel="noopener">NEXCO中日本 ↗</a></div>
+
+<h2 class="sec" id="story">สตอรี่ทริป วันต่อวัน</h2>
+<div class="legend">🚗 ขับรถ · 🚶 เที่ยว · 🏂 เล่น · 🎿 เช่าของ · 🍜 กิน · ♨️ พัก/ออนเซ็น · ⛩️ ไหว้พระ — เวลาเป็นค่าประมาณ · กดแต่ละแถวเพื่อดูรายละเอียด · “See map” เปิด Google Maps (มีรูป+รีวิว)</div>
+<div id="days"></div>
+
+<button class="morebtn" id="moreBtn" aria-expanded="false">📂 ข้อมูลเพิ่มเติม</button>
+<div id="more"></div>
+
+<footer>อัปเดต 13 ธ.ค. 2026 · 29–31 ธ.ค. · ที่พัก Tabino (29) + Milky House (30) · ราคา/เวลาเปิดเช็กจากเว็บทางการและเว็บท่องเที่ยว ณ วันที่ทำ — ช่วงปีใหม่ร้านอาจหยุดกะทันหัน เช็กอีกครั้งก่อนไป<br>เรต ¥1 ≈ ฿0.21 (ประมาณ, ธ.ค. 2026) · ไม่ใส่ MAPCODE เพราะหาแหล่งจริงไม่เจอ ใช้เบอร์โทร/ลิงก์แมพแทน</footer>
+</div>
+
+<script>
+(function(){
+var RATE=0.21;
+function y(n){return '¥'+n.toLocaleString('en-US')+' (฿'+Math.round(n*RATE).toLocaleString('en-US')+')';}
+function M(q){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);}
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+function esc(s){return String(s);}
+
+/* ---------- option card ---------- */
+function opt(o){
+  var h='<div class="opt'+(o.star?' star':'')+'"><h4>'+o.n+(o.star?'<span class="tag rec">⭐ แนะนำ</span>':'')+(o.bk?'<span class="tag '+(o.bk==='ไม่ต้องจอง'?'ok':(o.bk.indexOf('จองแล้ว')>-1?'ok':'need'))+'">'+o.bk+'</span>':'')+'</h4>';
+  if(o.d)h+='<p>'+o.d+'</p>';
+  var m=[];
+  if(o.p)m.push('💴 '+o.p);
+  if(o.h)m.push('🕘 '+o.h);
+  if(o.c)m.push('<span class="tag warn">'+o.c+'</span>');
+  if(m.length)h+='<p class="meta">'+m.join(' · ')+'</p>';
+  if(o.pk)h+='<p class="meta">🅿️ '+o.pk+'</p>';
+  var l='';
+  if(o.q)l+='<a href="'+M(o.q)+'" target="_blank" rel="noopener">See map ↗</a>';
+  if(o.tel)l+='<a href="tel:'+o.tel.replace(/[^0-9+]/g,'')+'">☎️ '+o.tel+'</a>';
+  if(o.url)l+='<a href="'+o.url+'" target="_blank" rel="noopener">'+(o.ul||'เว็บ/จอง ↗')+'</a>';
+  if(l)h+='<div class="links">'+l+'</div>';
+  return h+'</div>';
+}
+function txt(s){return '<p class="txt">'+s+'</p>';}
+
+/* ---------- ski areas ---------- */
+var SKI={
+ hiru:{n:'ひるがの高原 (ฮิรุกาโนะ)',short:'ฮิรุกาโนะ'},
+ washi:{n:'鷲ヶ岳 (วาชิงาทาเกะ)',short:'วาชิงาทาเกะ'},
+ dyna:{n:'ダイナランド (ไดนาแลนด์)',short:'ไดนาแลนด์'}
+};
+function skiSel(){var v=ls('sk_area');return SKI[v]?v:'hiru';}
+
+var SKI_OPTS={
+ hiru:{n:'ひるがの高原スキー場',star:true,d:'ลานกว้างลาดชันน้อย เหมาะมือใหม่สุดในโซนนี้ ลิฟต์ 3 ตัว · มีโรงเรียนสโนบอร์ด JSBA (กลุ่มเล็กสูงสุด 4 คน) · ใกล้ Smart IC 5 นาที ติดถนน 156',p:'ลิฟต์ 1 วัน '+y(5200)+' (รวมค่าเข้า) · บ่าย '+y(4000),h:'ลิฟต์ 8:00–16:30 (ช่วงปีใหม่) · ขายตั๋ว 7:40',pk:'ที่จอด '+y(1000)+'/คัน (5:00–17:30)',q:'ひるがの高原スキー場',tel:'0575-73-2311',url:'https://www.hiruganokogen.com/price/',ul:'ราคาทางการ ↗',bk:'ไม่ต้องจอง'},
+ washi:{n:'鷲ヶ岳スキー場',d:'ใหญ่กว่า 13 คอร์ส ลานกว้าง 400 ม. มือใหม่เล่นได้ มีออนเซ็น “鷲の湯” · ห่าง 高鷲IC ~3 นาที',p:'ลิฟต์ 1 วัน วันธรรมดา '+y(5400)+' / วันหยุด '+y(6400)+' (ปีใหม่น่าจะคิดราคาวันหยุด — เช็กก่อน)',h:'ลิฟต์ 8:00–16:30',pk:'ที่จอด 3,000 คัน '+y(1000),q:'鷲ヶ岳スキー場',tel:'0575-72-5105',bk:'ไม่ต้องจอง'},
+ dyna:{n:'ダイナランド',d:'ใหญ่สุด 17–18 คอร์ส (ต่อกับ 高鷲スノーパーク) สายเล่นจริงจัง มีโซนครอบครัว “Baboon” · มือใหม่อาจรู้สึกคนเยอะ',p:'ตั๋วร่วม 1 วัน วันธรรมดา '+y(6400)+' / วันหยุด '+y(7400)+' (รวมคูปองอาหาร ¥1,000) — ช่วง 29 ธ.ค.–2 ม.ค. ปีก่อนนับเป็น “วันพิเศษ”',h:'8:00–16:30 (ปีใหม่เปิด 6:00)',q:'ダイナランド スキー場',tel:'0575-72-6636',url:'https://www.dynaland.co.jp/',bk:'ไม่ต้องจอง'}
+};
+var SKI_LUNCH={
+ hiru:[
+  {n:'ร้านอาหารในลานฮิรุกาโนะ (レストラン)',star:true,d:'กินบนลาน ไม่ต้องถอดบูต · ขึ้นชื่อพิซซ่าเตาหิน (石窯PIZZA)',h:'ตามเวลาลาน',q:'ひるがの高原スキー場 レストラン',bk:'ไม่ต้องจอง'},
+  {n:'ร้านในลาน: ひるがのラウンジ / ร้านขายของด้านนอก',d:'ตัวเลือกเร็ว ถ้าร้านหลักคิวยาว (ช่วง 10–14 น. คนเยอะสุด)',q:'ひるがの高原スキー場',bk:'ไม่ต้องจอง'},
+  {n:'🏪 คอนบีนิ: FamilyMart ひるがの高原SA (ฝั่งขาลง, 24 ชม.)',d:'ซื้อข้าวปั้น/เครื่องดื่มตอนขาไป (แวะก่อนออก Smart IC)',h:'24 ชม.',q:'ファミリーマート ひるがの高原SA 下り',bk:'ไม่ต้องจอง'}
+ ],
+ washi:[
+  {n:'ร้านอาหารในลานวาชิงาทาเกะ',star:true,d:'มีหลายร้านในอาคารหลัก',q:'鷲ヶ岳スキー場 レストラン',bk:'ไม่ต้องจอง'},
+  {n:'鷲の湯 (ออนเซ็นในลาน)',d:'แช่ออนเซ็นหลังเล่น แล้วกินเบาๆ',q:'鷲ヶ岳スキー場 鷲の湯',bk:'ไม่ต้องจอง'},
+  {n:'🏪 คอนบีนิแถว 高鷲',d:'แวะซื้อก่อนขึ้นลาน',q:'コンビニ 郡上市高鷲町',bk:'ไม่ต้องจอง'}
+ ],
+ dyna:[
+  {n:'ร้านอาหารในลานไดนาแลนด์',star:true,d:'ใช้คูปองอาหาร ¥1,000 ที่มากับตั๋ววันหยุด',q:'ダイナランド レストラン',bk:'ไม่ต้องจอง'},
+  {n:'ร้านอาหารฝั่ง 高鷲スノーパーク',d:'ถ้าเล่นข้ามฝั่ง (ตั๋วร่วม)',q:'高鷲スノーパーク レストラン',bk:'ไม่ต้องจอง'},
+  {n:'🏪 คอนบีนิแถว 高鷲',d:'แวะซื้อก่อนขึ้นลาน',q:'コンビニ 郡上市高鷲町',bk:'ไม่ต้องจอง'}
+ ]
+};
+
+/* ---------- days ---------- */
+var ROUTES={"1": "https://www.google.com/maps/dir/?api=1&origin=%E3%83%88%E3%83%A8%E3%82%BF%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC+%E4%B8%89%E6%B2%B3%E5%AE%89%E5%9F%8E%E6%96%B0%E5%B9%B9%E7%B7%9A%E5%8F%A3&destination=%E3%81%9F%E3%81%B3%E3%81%AE%E3%83%9B%E3%83%86%E3%83%AB%E9%A3%9B%E9%A8%A8%E9%AB%98%E5%B1%B1+%E9%AB%98%E5%B1%B1%E5%B8%82%E6%9D%BE%E4%B9%8B%E6%9C%A8%E7%94%BA&waypoints=%E5%AE%97%E7%A5%87%E6%B0%B4+%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%7C%E3%81%9D%E3%81%B0%E3%81%AE%E5%B9%B3%E7%94%9A+%E6%9C%AC%E5%BA%97+%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%7C%E9%AB%98%E5%B1%B1+%E5%8F%A4%E3%81%84%E7%94%BA%E4%B8%A6+%E3%81%95%E3%82%93%E3%81%BE%E3%81%A1%E9%80%9A%E3%82%8A%7C%E9%A3%9B%E9%A8%A8%E7%89%9B+%E4%B8%B8%E6%98%8E+%E9%A3%9B%E9%A8%A8%E9%AB%98%E5%B1%B1%E5%BA%97&travelmode=driving", "2": "https://www.google.com/maps/dir/?api=1&origin=%E3%81%9F%E3%81%B3%E3%81%AE%E3%83%9B%E3%83%86%E3%83%AB%E9%A3%9B%E9%A8%A8%E9%AB%98%E5%B1%B1+%E9%AB%98%E5%B1%B1%E5%B8%82%E6%9D%BE%E4%B9%8B%E6%9C%A8%E7%94%BA&destination=%E3%83%9A%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3+%E3%83%9F%E3%83%AB%E3%82%AD%E3%83%BC%E3%83%8F%E3%82%A6%E3%82%B9+%E9%83%A1%E4%B8%8A%E5%B8%82%E9%AB%98%E9%B7%B2%E7%94%BA%E3%81%B2%E3%82%8B%E3%81%8C%E3%81%AE&waypoints=%E3%81%8B%E3%81%98%E6%A9%8B%E9%A3%9F%E5%A0%82+%E9%AB%98%E5%B1%B1%7C%E3%81%B2%E3%82%8B%E3%81%8C%E3%81%AE%E9%AB%98%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4&travelmode=driving", "3": "https://www.google.com/maps/dir/?api=1&origin=%E3%83%9A%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3+%E3%83%9F%E3%83%AB%E3%82%AD%E3%83%BC%E3%83%8F%E3%82%A6%E3%82%B9+%E9%83%A1%E4%B8%8A%E5%B8%82%E9%AB%98%E9%B7%B2%E7%94%BA%E3%81%B2%E3%82%8B%E3%81%8C%E3%81%AE&destination=%E3%83%88%E3%83%A8%E3%82%BF%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC+%E4%B8%89%E6%B2%B3%E5%AE%89%E5%9F%8E%E6%96%B0%E5%B9%B9%E7%B7%9A%E5%8F%A3&waypoints=%E3%81%9B%E3%81%9B%E3%82%89%E3%81%8E%E5%85%AC%E5%9C%92%E9%A7%90%E8%BB%8A%E5%A0%B4+%E7%99%BD%E5%B7%9D%E9%83%B7%7C%E8%8D%BB%E7%94%BA%E5%9F%8E%E8%B7%A1%E5%B1%95%E6%9C%9B%E5%8F%B0%7C%E3%81%B2%E3%82%8B%E3%81%8C%E3%81%AE%E9%AB%98%E5%8E%9FSA+%E4%B8%8A%E3%82%8A&travelmode=driving"};
+var DAYS=[
+{no:1,dow:'อ.',date:'29 ธ.ค.',title:'อันโจ → กุโจฮาจิมัง → ทาคายามะ',sub:'ขับ ~3 ชม. รวม · เดินเมืองเก่า 2 เมือง · นอน Tabino',items:[
+ {t:'07:15',e:'🍳',n:'อาหารเช้าแถวสถานี 三河安城',b:function(){return txt('กินก่อนรับรถ 08:00')+opt({n:'คาเฟ่/คิซซาเท็นแถว 三河安城 (โมนิ่งสไตล์ไอจิ)',star:true,d:'สั่งเครื่องดื่มได้ขนมปัง+ไข่ฟรีช่วงเช้า เช็กเวลาเปิดในแมพก่อน',q:'モーニング 三河安城駅',bk:'ไม่ต้องจอง'})+opt({n:'🏪 คอนบีนิรอบสถานี 三河安城 (7-Eleven / Lawson)',d:'เร็วสุด ซื้อกินบนรถได้',h:'24 ชม.',q:'コンビニ 三河安城駅',bk:'ไม่ต้องจอง'});}},
+ {t:'08:00',e:'🚗',n:'รับรถเช่า Toyota 三河安城新幹線口',b:function(){return opt({n:'トヨタレンタカー 三河安城新幹線口',star:true,d:'หน้าสถานีชินคันเซ็นมิกาวะอันโจ (ตึกจอดรถ にしきみ) · <b>ไอจิยางหิมะไม่ใช่มาตรฐาน ต้องขอ “スタッドレス” ตอนจอง</b> + ขอ 4WD + ETC · ใช้สาขานี้ (สาขา 新安城 วันที่ 31 ปิด 18:00)',p:'ประมาณ '+y(23100)+' (Yaris คลาส C1, 29 ธ.ค. 8:00 – 31 ธ.ค. เย็น) + 4WD '+y(4950)+' + ยางหิมะประมาณ '+y(6600)+' (ราคาจริงดูตอนจอง)',h:'8:00–20:00 ทุกวัน ไม่มีวันหยุด (31 ธ.ค. ก็เปิด)',q:'トヨタレンタカー 三河安城新幹線口',tel:'0566-77-0100',url:'https://rent.toyota.co.jp/',ul:'จองรถ ↗',bk:'จองทันที'})+txt('เอา: พาสปอร์ต + ใบขับขี่ (คนไทยใช้ IDP + ใบขับขี่ไทย) ทุกคนที่จะขับ · ถ่ายรูปรอยรอบคันก่อนออก');}},
+ {t:'08:20',e:'🛣️',n:'ขับไปกุโจฮาจิมัง (~1 ชม. 40 นาที)',b:function(){return txt('เส้นทาง: 豊田IC → 東名 → 小牧JCT → 一宮JCT → 東海北陸道 → 郡上八幡IC · ค่าทางด่วนประมาณ '+y(3300)+' · แวะห้องน้ำ SA/PA ระหว่างทางได้')+opt({n:'กุโจฮาจิมัง IC',q:'郡上八幡IC'});}},
+ {t:'10:15',e:'🚶',n:'เดินเมืองเก่ากุโจฮาจิมัง',b:function(){return txt('เมืองน้ำใส คลองไหลผ่านบ้าน เดินฟรีทั้งหมด ~1.5 ชม. · <b>ปราสาทกุโจฮาจิมังปิด 20 ธ.ค.–10 ม.ค.</b> (ดูจากข้างล่างพอ) · ร้านหลายร้านเริ่มหยุดปีใหม่แล้ว')+opt({n:'宗祇水 (โซงิซุย) + いがわ小径',star:true,d:'บ่อน้ำพุเก่าแก่ “น้ำดีอันดับ 1” ของญี่ปุ่น + ทางเดินริมคลองมีปลาคาร์ป',p:'ฟรี',h:'เดินได้ตลอด',q:'宗祇水 郡上八幡',bk:'ไม่ต้องจอง'})+opt({n:'郡上八幡 城下町プラザ (จุดจอด+เริ่มเดิน)',d:'ใช้เป็นจุดจอดรถแล้วเดินเข้าเมือง',pk:'ลานจอดหน้าพลาซ่า (ค่าจอดเช็กหน้างาน)',q:'郡上八幡 城下町プラザ',bk:'ไม่ต้องจอง'});}},
+ {t:'11:45',e:'🍜',n:'มื้อเที่ยงกุโจ',b:function(){return opt({n:'そばの平甚 本店',star:true,d:'โซบะมันจิ (自然薯) เส้นหนึบ · เซ็ตโซบะ+ข้าวหน้าเนื้อฮิดะ · คิวเยอะช่วงเที่ยง',p:'ざるそば ~¥870 (ราคาเก่า ประมาณ)',h:'11:00–16:00 · หยุดต้นปี (29 ธ.ค. ควรเปิด แต่หน้าหนาวให้โทรเช็ก)',pk:'ที่จอดร้าน 8 คัน ฟรี',q:'そばの平甚 本店 郡上八幡',bk:'ไม่ต้องจอง'})+opt({n:'せせらぎ亭 郡上八幡',d:'อาหารพื้นบ้าน/ทะเล ชุดเซ็ต',h:'11:00–15:00 · ปิดพุธ · ปฏิทินร้านขึ้นว่าเปิด 29 ธ.ค.',q:'せせらぎ亭 郡上八幡',bk:'ไม่ต้องจอง'})+opt({n:'🏪 คอนบีนิแถว 郡上八幡IC',d:'สำรองถ้าร้านหยุด',h:'24 ชม.',q:'コンビニ 郡上八幡IC',bk:'ไม่ต้องจอง'});}},
+ {t:'13:15',e:'🛣️',n:'ขับไปทาคายามะ (~1 ชม. 15 นาที)',b:function(){return txt('郡上八幡IC → 東海北陸道 → 飛騨清見IC → 中部縦貫道 (ฟรี) → 高山IC · ค่าทางด่วนประมาณ '+y(1700)+' · ช่วง ひるがの–荘川 หิมะหนักสุด ขับช้า เว้นระยะ')+opt({n:'ひるがの高原SA (下り) — SA ที่สูงที่สุดในญี่ปุ่น',star:true,d:'แวะห้องน้ำ + ชูครีมนมฮิรุกาโนะ · มี FamilyMart และปั๊มน้ำมัน 24 ชม.',h:'ร้าน 8:00–20:00',q:'ひるがの高原SA 下り',bk:'ไม่ต้องจอง'});}},
+ {t:'14:45',e:'🚶',n:'เมืองเก่าทาคายามะ (古い町並) — จอดรถแล้วเดิน',b:function(){return txt('ถนนซันมาจิ บ้านไม้สมัยเอโดะ โรงสาเก ร้านปิดราว 17:00 · <b>高山陣屋 ปิด 29 ธ.ค.–3 ม.ค.</b>')+opt({n:'古い町並 (さんまち通り)',star:true,p:'ฟรี',h:'ร้านส่วนใหญ่ ~9:00–17:00',q:'高山 古い町並',bk:'ไม่ต้องจอง'})+opt({n:'ซูชิเนื้อฮิดะริมทาง (飛騨牛握り)',d:'หลายร้านในถนนเก่า · ร้านต้นตำรับ 坂口屋 <b>ปิดวันอังคาร = วันนี้ปิด</b>',p:'ประมาณ ¥1,000–1,500/2 คำ',h:'ส่วนใหญ่ ~10:00–17:00',q:'飛騨牛 握り 高山 古い町並',bk:'ไม่ต้องจอง'})+opt({n:'中橋 (สะพานแดง)',d:'จุดถ่ายรูปประจำเมือง',p:'ฟรี',q:'中橋 高山',bk:'ไม่ต้องจอง'})+opt({n:'🅿️ ที่จอดใกล้เมืองเก่า',d:'หาลานที่มีราคาสูงสุดต่อวัน (最大料金)',q:'駐車場 高山 古い町並',bk:'ไม่ต้องจอง'});}},
+ {t:'17:00',e:'🍖',n:'มื้อเย็น: เนื้อฮิดะ (ขับจากเมืองเก่า ~5 นาที)',b:function(){return opt({n:'京や (เคียวยะ)',d:'บ้านไม้เก่า 160 ปี นั่งรอบเตาอิโรริ · <b>ปิดวันอังคาร = วันนี้ปิด</b>',p:'ประมาณ ¥2,000–4,000/คน',h:'11:00–22:00 (LO 21:30) ตามเว็บจอง · บางแหล่งบอก 17:00–20:00 → โทรเช็ก · ปิดอังคาร',pk:'ที่จอด 12 คัน',q:'京や 高山 大新町',tel:'0577-34-7660',bk:'ไม่ต้องจอง'})+opt({n:'飛騨牛 丸明 飛騨高山店',star:true,d:'ยากินิกุ/สเต๊กเนื้อฮิดะ ไม่รับจอง ไปให้ถึง ~17:00',p:'ประมาณ ¥4,000–5,000/คน',h:'11:00–21:00 (LO 20:30) · หยุดเฉพาะ 1 ม.ค.',pk:'มีที่จอดฟรี',q:'飛騨牛 丸明 飛騨高山店',tel:'0577-35-5858',bk:'ไม่ต้องจอง'})+opt({n:'甚五郎らーめん 本店',d:'ราเมงทาคายามะ · ซื้อกลับเป็นของฝากได้',p:'ประมาณ ¥650–900',h:'10:30–15:00, 20:00–01:30',q:'甚五郎らーめん 本店 高山',bk:'ไม่ต้องจอง'})+opt({n:'🏪 คอนบีนิระหว่างทางกลับโรงแรม',h:'24 ชม.',q:'コンビニ 高山市',bk:'ไม่ต้องจอง'});}},
+ {t:'19:00',e:'🏨',n:'เช็กอิน Tabino Hotel Hida Takayama',b:function(){return opt({n:'たびのホテル飛騨高山 (คืนที่ 1)',star:true,d:'ห้อง Deluxe เตียงเดี่ยว 3 เตียง 18 ตร.ม. · ออนเซ็น+บ่อกลางแจ้ง · ห่างตัวเมือง ขับ ~10 นาที',h:'เช็กอิน 15:00 · เอาต์ 11:00',pk:'จอดฟรี เข้าออกได้ตลอด',q:'たびのホテル飛騨高山',bk:'จองแล้ว'})+txt('เข้าพักหลังกินข้าว — เช็กอินได้ถึง 24:00 · ไม่ต้องขับเข้าออกเมือง 2 รอบ (โรงแรมอยู่ฝั่งตะวันออกของเมือง)');}},
+ {t:'20:00',e:'♨️',n:'ออนเซ็นโรงแรม · เตรียมของเล่นพรุ่งนี้',b:function(){return txt('ตั้งปลุก 06:30 · เติมน้ำมันถ้าต่ำกว่าครึ่งถัง · <b>ซื้อของกินมื้อเย็นพรุ่งนี้ไว้ด้วย</b> เพราะแถวฮิรุกาโนะตอนเย็นร้านน้อยมาก');}}
+]},
+{no:2,dow:'พ.',date:'30 ธ.ค.',title:'วันสโนบอร์ด 🏂 → นอนติดลาน',sub:'เล่นเต็มวัน · นอน Milky House',ski:true,items:[
+ {t:'06:45',e:'🍞',n:'อาหารเช้า + เช็กเอาต์ Tabino',b:function(){return txt('เช็กเอาต์ เอากระเป๋าขึ้นรถให้หมด')+opt({n:'かじ橋食堂 (คาจิบาชิ โชคุโด)',star:true,d:'ร้านข้าวชุดเช้าใกล้ตลาดเช้าแม่น้ำมิยากาวะ · กินเร็วแล้วออก',p:'ชุดเช้า ~¥600 (ราคาเก่า ประมาณ)',h:'6:00–17:00 · หยุด 1–3 ม.ค. (30 ธ.ค. เปิด)',q:'かじ橋食堂 高山',bk:'ไม่ต้องจอง'})+opt({n:'コメダ珈琲店 ピュア高山店',d:'โมนิ่ง (สั่งเครื่องดื่มได้ขนมปังฟรีถึง 11:00) มีที่จอด',h:'7:00–23:00 ไม่มีวันหยุด',q:'コメダ珈琲店 ピュア高山店',tel:'0577-35-7500',bk:'ไม่ต้องจอง'})+opt({n:'🏪 คอนบีนิ',d:'เร็วสุด · ซื้อเสบียงมื้อเย็นคืนนี้ด้วย',h:'24 ชม.',q:'コンビニ 高山市',bk:'ไม่ต้องจอง'});}},
+ {t:'07:20',e:'🚗',n:'ขับไปลาน (~55 นาที–1 ชม.)',b:function(){return txt('高山IC → 中部縦貫道 (ฟรี) → 飛騨清見IC → 東海北陸道 → ひるがの高原SA スマートIC · ค่าทางด่วนประมาณ '+y(900)+' · เช้ามืดถนนเป็นน้ำแข็ง ขับไม่เกิน 50–60');}},
+ {t:'08:15',e:'🏂',n:'เลือกลาน',pick:true,b:function(){var s=skiSel();var h=txt('แตะวงกลมเพื่อเลือก — มื้อเที่ยงจะเปลี่ยนตามลาน (จำไว้ในเครื่อง) · ที่พักคืนนี้อยู่ติดฮิรุกาโนะ ถ้าเลือกลานอื่นต้องขับกลับมา ~15–20 นาที');for(var k in SKI){h+='<label class="pick"><input type="radio" name="skiarea" value="'+k+'"'+(k===s?' checked':'')+'>'+SKI[k].n+(k==='hiru'?' <span class="tag rec">⭐ แนะนำมือใหม่ + ติดที่พัก</span>':'')+'</label>';}for(var j in SKI_OPTS){h+=opt(SKI_OPTS[j]);}return h;}},
+ {t:'08:30',e:'🎿',n:'เช่าอุปกรณ์ + ซื้อลิฟต์',b:function(){return txt('ฮิรุกาโนะ: ร้านเช่าเปิด 7:30 (วันหยุด/ปีใหม่) · จองล่วงหน้าออนไลน์ได้ถึง 12:00 วันก่อน (บัตรเครดิต) · <b>ต้องมีบัตรมีรูป</b> (พาสปอร์ต) · จอดรถที่ลาน (ยังเช็กอินเพนชั่นไม่ได้จนบ่าย 3)')+opt({n:'เช่าที่ลานฮิรุกาโนะ',star:true,p:'บอร์ด+บูต '+y(6500)+' · ชุด '+y(5500)+' · หมวกกันน็อก '+y(1000)+' · ฟูลเซ็ต (รวมชุด+ถุงมือ+แว่น) '+y(13000),h:'7:30–16:30',q:'ひるがの高原スキー場',url:'https://www.hiruganokogen.com/rental/',ul:'จองเช่าล่วงหน้า ↗',bk:'จองก่อน 1 วัน'});}},
+ {t:'09:30',e:'🏂',n:'คลาสมือใหม่ / คนเป็นเล่นเอง',b:function(){return '<div class="split"><div>'+opt({n:'🔰 มือใหม่: JSBA คลาส 90 นาที',star:true,d:'รอบ 10:00–11:30 (เช็กอิน 9:30) · กลุ่มไม่เกิน 4 คน',p:y(6000)+' (180 นาที '+y(11500)+')',q:'ひるがの高原スキー場',tel:'090-3835-4165',url:'https://reserve.bsbs.jp/?cd=HGN',ul:'จองออนไลน์ ↗',bk:'จองก่อน ~7 วัน'})+'</div><div>'+opt({n:'🏂 คนเป็น: เล่นเอง',d:'ลิฟต์ควอดตัวแรก / Fast Pass ถ้าคิวยาว',p:'Fast Pass '+y(7200)+' (จำกัด 80 ใบ)',bk:'ไม่ต้องจอง'})+'</div></div>'+txt('คลาสสอนเป็นภาษาญี่ปุ่น — ถามเรื่องภาษาอังกฤษตอนจอง · อีกเจ้า: SIA กลุ่มครึ่งวัน '+y(5000)+' โทร 070-8958-7890 · ลิฟต์คู่โซนมือใหม่ฟรีวันธรรมดา แต่ช่วง 29 ธ.ค.–3 ม.ค. น่าจะไม่นับ');}},
+ {t:'12:00',e:'🍜',n:'มื้อเที่ยงบนลาน',lunch:true,b:function(){var s=skiSel();var h=txt('แสดงร้านของ: <b>'+SKI[s].short+'</b> (เปลี่ยนลานได้ที่แถว 08:15) · กินก่อน 11:30 หรือหลัง 13:00 คิวน้อยกว่า');SKI_LUNCH[s].forEach(function(o){h+=opt(o);});return h;}},
+ {t:'13:00',e:'🏂',n:'เล่นต่อจนลิฟต์ปิด 16:30',b:function(){return txt('ไม่ต้องรีบเลิก เพราะที่พักอยู่ติดลาน · มือใหม่พักบ่อยๆ ดื่มน้ำ');}},
+ {t:'16:30',e:'🏨',n:'คืนของ → เช็กอิน Pension Milky House',b:function(){return opt({n:'ひるがの高原 ペンション ミルキーハウス (คืนที่ 2)',star:true,d:'ห้องทวินมีลอฟต์ 25 ตร.ม. พัก 3 คน (คนที่ 3 นอนบนลอฟต์) · ห้องอาบน้ำแบบจองเวลาใช้ส่วนตัว · ห้องตากของ',h:'เช็กอิน 15:00–22:30 · เอาต์ 7:00–10:00',pk:'จอดฟรี',q:'ペンション ミルキーハウス ひるがの',bk:'จองแล้ว'});}},
+ {t:'18:00',e:'🍜',n:'มื้อเย็นคืนที่ 2',b:function(){return txt('แถวฮิรุกาโนะร้านอาหารน้อย และช่วงปลายปีอาจปิด — <b>ถามเพนชั่นล่วงหน้าว่าเพิ่มอาหารเย็นได้ไหม</b> (ปกติมีคอร์สอาหารฝรั่ง) ถ้าไม่ได้ ใช้เสบียงที่ซื้อมา')+opt({n:'อาหารเย็นของเพนชั่น (ถ้าเพิ่มได้)',star:true,d:'ไม่ต้องขับรถบนหิมะตอนมืด',bk:'ถามก่อน'})+opt({n:'🏪 เสบียงจากคอนบีนิ',d:'ซื้อที่ทาคายามะตอนเช้า หรือคอนบีนิระหว่างทาง',h:'24 ชม.',q:'コンビニ 郡上市高鷲町',bk:'ไม่ต้องจอง'})+opt({n:'ร้านอาหารในลาน (ก่อนลานปิด)',d:'กินมื้อเย็นเร็วที่ลานก่อนเลิก',q:'ひるがの高原スキー場 レストラン',bk:'ไม่ต้องจอง'});}}
+]},
+{no:3,dow:'พฤ.',date:'31 ธ.ค.',title:'ชิราคาวาโกะ ❄️ → กลับอันโจ',sub:'ออก 7:00 · คืนรถก่อน 20:00',items:[
+ {t:'06:45',e:'🍞',n:'อาหารเช้า + เช็กเอาต์ 7:00',b:function(){return txt('เพนชั่นให้เช็กเอาต์ได้ตั้งแต่ 7:00 · กินเสบียงที่ซื้อไว้ หรือแวะ FamilyMart ที่ ひるがの高原SA (ฝั่งขาลง เปิด 24 ชม.) ตอนขึ้นทางด่วน')+opt({n:'🏪 FamilyMart ひるがの高原SA (下り)',star:true,d:'อยู่บนทางไปชิราคาวาโกะพอดี',h:'24 ชม.',q:'ファミリーマート ひるがの高原SA 下り',bk:'ไม่ต้องจอง'});}},
+ {t:'07:00',e:'🚗',n:'ขับไปชิราคาวาโกะ (~40 นาที)',b:function(){return txt('ひるがの高原SA スマートIC → 東海北陸道 → 白川郷IC → ถนน 156 · ค่าทางด่วนประมาณ '+y(800)+' · ช่วง 荘川–白川郷 อุโมงค์ยาวสลับหิมะ');}},
+ {t:'07:50',e:'🅿️',n:'จอดรถ せせらぎ公園駐車場',b:function(){return opt({n:'村営 せせらぎ公園駐車場',star:true,d:'ลานจอดหลักของหมู่บ้าน เดินข้ามสะพานแขวน “であい橋” เข้าหมู่บ้าน · ห้ามเข้ามารอก่อนเวลาเปิด',p:y(2000)+'/คัน (ขึ้นราคาตั้งแต่ ต.ค. 2025 · อาจมีค่าเพิ่มช่วงปีใหม่) · <b>เงินสดเท่านั้น</b>',h:'8:00–17:00',q:'せせらぎ公園駐車場 白川郷',tel:'05769-6-3111',bk:'ไม่ต้องจอง'})+txt('เช็กรถติด/ที่จอดที่ <a href="https://shirakawa-go.gr.jp/" target="_blank" rel="noopener">เว็บท่องเที่ยวชิราคาวาโกะ ↗</a>');}},
+ {t:'08:15',e:'🚶',n:'เดินหมู่บ้านกัสโชะ',b:function(){return txt('หมู่บ้านคนอยู่จริง เดินเงียบๆ ไม่เข้าเขตบ้าน · ทางลื่นมาก ใส่รองเท้าดอกยาง · ปลายปีบ้านเปิดชม/ร้านบางแห่งหยุด เช็กหน้างาน')+opt({n:'白川八幡神社',d:'ศาลเจ้าประจำหมู่บ้าน กลางหิมะ',p:'ฟรี',q:'白川八幡神社',bk:'ไม่ต้องจอง'})+opt({n:'和田家 (บ้านวาดะ)',star:true,d:'บ้านกัสโชะใหญ่สุด สมบัติชาติ เข้าไปดูชั้นบนได้',p:'ประมาณ ¥400',c:'31 ธ.ค. เช็กหน้างาน',q:'和田家 白川郷',bk:'ไม่ต้องจอง'})+opt({n:'明善寺 + 合掌造り民家園',d:'วัดหลังคาฟาง / พิพิธภัณฑ์กลางแจ้งฝั่งลานจอด',c:'ปลายปีเช็กหน้างาน',q:'明善寺 白川郷',bk:'ไม่ต้องจอง'});}},
+ {t:'09:30',e:'📸',n:'จุดชมวิวมองหมู่บ้านจากบน',b:function(){return opt({n:'荻町城跡展望台 (จุดชมวิวซากปราสาทโอกิมาจิ)',star:true,d:'มุมโปสการ์ดหมู่บ้านหิมะ · เดินขึ้น ~20 นาที หรือรถชัทเทิล',p:'ชมวิวฟรี · ชัทเทิล ~¥200/เที่ยว',c:'ชัทเทิลหน้าหนาวอาจงด',q:'荻町城跡展望台',bk:'ไม่ต้องจอง'})+opt({n:'城山天守閣 展望台',d:'จุดชมวิวเอกชนข้างกัน มีคาเฟ่/ร้านของฝาก',q:'城山天守閣 展望台 白川郷',tel:'05769-6-1728',bk:'ไม่ต้องจอง'});}},
+ {t:'11:00',e:'🍜',n:'มื้อเที่ยง',b:function(){return txt('ช่วงปลายปีร้านเปิดไม่แน่นอน — ถ้าเปิดกินในหมู่บ้านเลย ถ้าเต็ม/ปิดไปกิน SA ขากลับ')+opt({n:'ひるがの高原SA (上り) ฟู้ดคอร์ท',star:true,d:'อยู่บนทางกลับพอดี (~40 นาทีจากหมู่บ้าน) · เคจังด้ง/ราเมงทาคายามะ · ชูครีมเป็นของฝาก',h:'8:00–20:00',q:'ひるがの高原SA 上り',bk:'ไม่ต้องจอง'})+opt({n:'蕎麦 脇本 (ชิราคาวาโกะ)',d:'โซบะโม่หิน + ข้าวหน้าสเต๊กเนื้อฮิดะ ใกล้ลานจอด',h:'11:00–17:00 · หยุดไม่แน่นอน',q:'蕎麦 脇本 白川郷',tel:'05769-6-1500',bk:'ไม่ต้องจอง'})+opt({n:'🏪 ニューヤマザキデイリーストア 飛騨白川郷',d:'คอนบีนิร้านเดียวในหมู่บ้าน',q:'ヤマザキデイリーストア 白川郷',tel:'05769-6-1365',bk:'ไม่ต้องจอง'});}},
+ {t:'11:45',e:'🛣️',n:'ขับกลับอันโจ (~3 ชม.)',b:function(){return txt('白川郷IC → 東海北陸道 → 一宮JCT → 小牧JCT → 東名 → 豊田IC → 三河安城 · ค่าทางด่วนประมาณ '+y(4400)+' · ขาลงจากเขาหิมะช่วงแรกขับช้า · ผลัดคนขับทุก ~1.5 ชม. · 31 ธ.ค. รถติดขากลับบางช่วง เผื่อเวลา');}},
+ {t:'15:30',e:'⛽',n:'เติมน้ำมันเต็มถังใกล้ร้านรถ',b:function(){return opt({n:'ปั๊มน้ำมันใกล้สถานี 三河安城',d:'คืนรถต้องเติมเต็ม เก็บใบเสร็จไว้โชว์ · ปั๊มเซลฟ์: เลือก “レギュラー” (สีแดง) · 31 ธ.ค. บางปั๊มปิดเร็ว',q:'ガソリンスタンド 三河安城駅',bk:'ไม่ต้องจอง'});}},
+ {t:'16:00',e:'🚗',n:'คืนรถ Toyota 三河安城新幹線口',b:function(){return txt('ร้านเปิด 8:00–20:00 (31 ธ.ค. ก็เปิด) · เผื่อรถติด แต่อย่าเกิน 20:00 · คืนบัตร ETC/ชำระค่าทางด่วน · เช็กของลืมในรถ');}},
+ {t:'16:30',e:'🍜',n:'มื้อเย็นแถว 三河安城',b:function(){return txt('31 ธ.ค. ร้านเล็กปิดเร็ว — ร้านเชนรอบสถานีเปิดมากกว่า · กินโซบะข้ามปี (年越しそば) ได้ตามธรรมเนียม')+opt({n:'ร้านอาหารรอบสถานี 三河安城',star:true,q:'レストラン 三河安城駅',bk:'ไม่ต้องจอง'})+opt({n:'🏪 คอนบีนิรอบสถานี',h:'24 ชม.',q:'コンビニ 三河安城駅',bk:'ไม่ต้องจอง'});}}
+]}
+];
+
+/* ---------- render days (lazy) ---------- */
+var daysEl=document.getElementById('days');
+var html='';
+DAYS.forEach(function(d,i){
+  html+='<section class="day" id="day'+d.no+'" data-i="'+i+'"><button class="dayhead" aria-expanded="false"><span class="dno">วัน<b>'+d.no+'</b></span><span class="dt"><span class="ttl">'+d.dow+' '+d.date+' · '+d.title+'</span><br><small>'+d.sub+'</small></span><span class="chev">›</span></button><div class="daybody"></div></section>';
+});
+daysEl.innerHTML=html;
+
+function buildDay(sec){
+  var d=DAYS[+sec.getAttribute('data-i')];var b=sec.querySelector('.daybody');
+  if(b.getAttribute('data-built'))return;
+  var h=ROUTES[d.no]?'<a class="cbtn" style="display:block;text-align:center;text-decoration:none;margin:2px 0 10px" href="'+ROUTES[d.no]+'" target="_blank" rel="noopener">🗺️ เปิดเส้นทางทั้งวันใน Google Maps ↗</a>':'';
+  d.items.forEach(function(it,j){
+    h+='<div class="item'+(it.lunch?' lunch':'')+'" data-j="'+j+'"><button class="ihead"><span class="tm">'+it.t+'</span><span class="em">'+it.e+'</span><span class="nm">'+it.n+'</span><span class="chev">›</span></button><div class="ibody"></div></div>';
+  });
+  b.innerHTML=h;b.setAttribute('data-built','1');
+}
+function buildItem(item){
+  var sec=item.closest('.day');var d=DAYS[+sec.getAttribute('data-i')];var it=d.items[+item.getAttribute('data-j')];
+  var b=item.querySelector('.ibody');b.innerHTML=it.b();b.setAttribute('data-built','1');
+}
+daysEl.addEventListener('click',function(e){
+  var dh=e.target.closest('.dayhead');
+  if(dh){var sec=dh.parentNode;buildDay(sec);var o=sec.classList.toggle('open');dh.setAttribute('aria-expanded',o);return;}
+  var ih=e.target.closest('.ihead');
+  if(ih){var item=ih.parentNode;if(!item.querySelector('.ibody').getAttribute('data-built'))buildItem(item);item.classList.toggle('open');}
+});
+daysEl.addEventListener('change',function(e){
+  if(e.target.name==='skiarea'){ls('sk_area',e.target.value);
+    var l=document.querySelector('#day2 .item.lunch .ibody');if(l&&l.getAttribute('data-built')){buildItem(l.parentNode);}}
+});
+/* open today's or first day by default */
+(function(){var first=document.getElementById('day1');buildDay(first);first.classList.add('open');})();
+
+/* ---------- more info sections ---------- */
+var CHECK_BOOK=[
+ ['b2','🔴 รถเช่า Toyota 三河安城新幹線口 รับ 29 ธ.ค. 08:00 คืน 31 ธ.ค. + <b>ขอยางสตัดเลส</b> + 4WD + ETC — <b>จองทันที</b> (☎️ 0566-77-0100 / ศูนย์จอง 0800-7000-111)'],
+ ['b1','🟢 คืน 29: Tabino Hotel Hida Takayama — ห้องเตียงเดี่ยว 3 เตียง · จ่าย 25 ธ.ค. · ยกเลิกฟรีก่อน 27 ธ.ค.'],
+ ['b1b','🟢 คืน 30: Pension Milky House — ห้องทวิน+ลอฟต์ · จ่าย 20 ธ.ค. · ยกเลิกฟรีก่อน 22 ธ.ค. · <b>ถามเรื่องอาหารเย็น + ที่นอนบนลอฟต์</b>'],
+ ['b3','🟠 คลาสสโนบอร์ดมือใหม่ JSBA ฮิรุกาโนะ วันที่ 30 — จองก่อน ~7 วัน <a href="https://reserve.bsbs.jp/?cd=HGN" target="_blank" rel="noopener">จอง ↗</a>'],
+ ['b4','🟡 ใบขับขี่สากล (IDP) ถ้าใช้ใบขับขี่ไทย — ทำที่ขนส่งก่อนบิน'],
+ ['b5','🟡 เช่าอุปกรณ์ล่วงหน้า (ไม่บังคับ) — ภายใน 12:00 ของ 29 ธ.ค. <a href="https://www.hiruganokogen.com/rental/" target="_blank" rel="noopener">ลิงก์ ↗</a>'],
+ ['b6','⚪ ร้านอาหาร — แผนนี้เลือกร้านไม่ต้องจองทั้งหมด']
+];
+var CHECK_PRE=[
+ ['p1','พาสปอร์ต + ใบขับขี่ + IDP ของทุกคนที่จะขับ'],['p2','บัตรเครดิต + เงินสดเยน (ลานจอดชิราคาวาโกะรับเงินสดเท่านั้น)'],
+ ['p3','แจ็กเก็ต/กางเกงกันน้ำ (หรือเช่า), ถุงมือกันน้ำ, หมวกไหมพรม, ถุงเท้ายาว'],['p4','รองเท้าดอกยางลึกสำหรับเดินหิมะ/น้ำแข็ง'],
+ ['p5','แว่นกันแดด/กอกเกิล, ครีมกันแดด, ลิปบาล์ม'],['p6','ไอ้ร้อนแปะ (カイロ) — ซื้อในคอนบีนิได้'],
+ ['p7','แอปแผนที่ + ดาวน์โหลดแผนที่ออฟไลน์'],['p8','คืนวันที่ 28: เช็กพยากรณ์หิมะ + ปิดถนน 東海北陸道'],
+ ['p9','ประกันเดินทางที่คุ้มครองกีฬาหิมะ']
+];
+function checklist(arr,key){
+  var saved={};try{saved=JSON.parse(ls(key)||'{}')||{};}catch(e){}
+  return arr.map(function(c){var on=saved[c[0]];return '<label class="chk'+(on?' done':'')+'"><input type="checkbox" data-key="'+key+'" data-id="'+c[0]+'"'+(on?' checked':'')+'><span>'+c[1]+'</span></label>';}).join('')+'<p class="txt" style="margin-top:6px">ติ๊กแล้วจำไว้เฉพาะในเครื่องนี้</p>';
+}
+
+var JP='【お問い合わせ】\nペンション ミルキーハウス ご担当者様\n\n12月30日に1泊、大人3名で予約しております（Agoda経由）。\n\n1. ツインルーム（ロフト付き）で3名ですが、3人目はロフトで寝る形でしょうか。ロフトに布団などの寝具はありますか。\n2. 12月30日はひるがの高原スキー場で滑ってから、17時頃にチェックインする予定です。スキー場に車を停めたままでも大丈夫ですか。\n3. 12月30日の夕食を追加でお願いすることはできますか。近くで営業している飲食店があれば教えてください。\n4. 12月31日は白川郷へ行くため、朝7時にチェックアウトしたいです。\n\nよろしくお願いいたします。';
+var TH='【สอบถาม】\nเรียนเจ้าหน้าที่ Pension Milky House\n\nเราจองไว้ 1 คืน วันที่ 30 ธ.ค. ผู้ใหญ่ 3 คน (ผ่าน Agoda)\n\n1. ห้องทวินมีลอฟต์สำหรับ 3 คน คนที่ 3 นอนบนลอฟต์ใช่ไหม บนลอฟต์มีฟูก/ที่นอนไหม\n2. วันที่ 30 จะเล่นสกีที่ลานฮิรุกาโนะก่อน แล้วเช็กอินราว 17:00 จอดรถที่ลานไว้ก่อนได้ไหม\n3. ขอเพิ่มอาหารเย็นวันที่ 30 ได้ไหม และมีร้านอาหารแถวนั้นที่เปิดไหม\n4. วันที่ 31 ธ.ค. จะไปชิราคาวาโกะ อยากเช็กเอาต์ 7 โมงเช้า\n\nขอบคุณครับ';
+
+var CAR_PP=Math.round((23100+4950+6600+11100+6300+3000)/3);
+var SECTIONS=[
+{id:'s-book',t:'📌 ต้องจองก่อน',f:function(){return '<p class="txt">เรียงตามความด่วน</p>'+checklist(CHECK_BOOK,'sk_book')+'<div class="note">กติกาทริป: คนขับพักทุก ~1.5 ชม. · ต้องเป็นยางสตัดเลส (+4WD ถ้าได้) ห้ามยางปกติขึ้นเขาเด็ดขาด · คืนรถก่อน 20:00 วันที่ 31 ธ.ค.</div>';}},
+{id:'s-budget',t:'💰 งบ',f:function(){
+ var rows=[['รถเช่า Yaris 29–31 ธ.ค.',23100,'ประมาณ ต่อคัน (24 ชม. ¥8,580 + วันละ ¥7,260)'],['4WD',4950,'ต่อคัน (¥1,650/24 ชม. × 3)'],['ยางหิมะ (スタッドレス)',6600,'<b>ประมาณ</b> ต่อคัน — Toyota คิดต่างกันแต่ละสาขา ดูในหน้ายืนยันจอง'],['ทางด่วนทั้งทริป',11100,'ประมาณ ต่อคัน'],['น้ำมัน ~480 กม.',6300,'ประมาณ ต่อคัน (¥170/ลิตร, 13 กม./ลิตร)'],['ที่จอด: ลานสกี+ชิราคาวาโกะ',3000,'ต่อคัน (ที่พักทั้ง 2 ที่จอดฟรี)'],['ลิฟต์ฮิรุกาโนะ 1 วัน',5200,'ต่อคน'],['เช่าบอร์ด+บูต',6500,'ต่อคน'],['เช่าชุด (ถ้าไม่มี)',5500,'ต่อคน'],['คลาส 90 นาที (มือใหม่)',6000,'ต่อคน'],['อาหาร 3 วัน',15000,'ประมาณ ต่อคน']];
+ var h='<h3 class="ttl" style="font-size:15px">🏠 ค่าที่พักต่อคน</h3><p class="txt">คืน 29 Tabino: ฿6,661/ห้อง ≈ ฿2,220/คน · คืน 30 Milky House: ฿6,174/ห้อง ≈ ฿2,058/คน → รวม ≈ <b>฿4,280/คน</b> (ตามราคาที่เห็นใน Agoda ตอนจอง)</p>';
+ h+='<h3 class="ttl" style="font-size:15px;margin-top:10px">👤 สรุปต่อคน ทั้งทริป (ประมาณ)</h3><div class="tbl"><table><tr><th>รายการ</th><th class="r">มือใหม่ (เช่าครบ+คลาส)</th><th class="r">คนเป็น (เช่าบอร์ด+ชุด)</th></tr>'+
+  [['🏠 ที่พัก 2 คืน (หาร 3)','฿4,278','฿4,278'],['🚗 รถ+ยางหิมะ+4WD+ทางด่วน+น้ำมัน+ที่จอด (หาร 3)',y(18350),y(18350)],['🎿 ลิฟต์ 1 วัน',y(5200),y(5200)],['🏂 บอร์ด+บูต',y(6500),y(6500)],['🧥 ชุดสกี',y(5500),y(5500)],['🔰 คลาส 90 นาที',y(6000),'—'],['🍜 อาหาร 3 วัน',y(15000),y(15000)],['🎫 ค่าเข้า/ภาษีที่พัก',y(600),y(600)]].map(function(r){return '<tr><td>'+r[0]+'</td><td class="r">'+r[1]+'</td><td class="r">'+r[2]+'</td></tr>';}).join('')+
+  '<tr><td><b>รวม</b></td><td class="r"><b>≈ ฿16,300</b></td><td class="r"><b>≈ ฿15,000</b></td></tr></table></div><p class="txt">รวมยางหิมะ+4WD แล้ว (ยางหิมะเป็นค่าประมาณ — ดูราคาจริงในหน้ายืนยันจอง) · ไม่รวม: ของฝาก · ประกัน · ตั๋วเครื่องบิน/เดินทางมาอันโจ · ถ้ามีชุดสกีเอง ลดอีก ~฿1,155</p>';
+ h+='<button class="cbtn" id="cmpBtn">🚗 เปรียบเทียบ มีรถ vs ไม่มีรถ</button><div id="cmp" class="hide"></div>';
+ h+='<h3 class="ttl" style="font-size:15px;margin-top:10px">ค่าใช้จ่ายอื่น</h3><div class="tbl"><table><tr><th>รายการ</th><th class="r">ราคา</th><th>หมายเหตุ</th></tr>';
+ rows.forEach(function(r){h+='<tr><td>'+r[0]+'</td><td class="r">'+y(r[1])+'</td><td>'+r[2]+'</td></tr>';});
+ return h+'</table></div><p class="txt">ค่ารถ+ทางด่วน+น้ำมัน+ที่จอด หาร 3 ≈ <b>'+y(CAR_PP)+'/คน</b> (ประมาณ)</p>';}},
+{id:'s-hotel',t:'🏠 ที่พัก',f:function(){
+ return opt({n:'คืน 29 ธ.ค. · たびのホテル飛騨高山 (Tabino Hotel Hida Takayama)',star:true,d:'ห้อง Deluxe เตียงเดี่ยว 3 เตียง 18 ตร.ม. (พัก 3 คนพอดี ห้องแคบ วางกระเป๋าดีๆ) · ออนเซ็น+บ่อกลางแจ้ง · รีวิว 8.6 · ห่างตัวเมืองขับ ~10 นาที มีรถรับส่งไปสถานี (ต้องจอง)',p:'฿6,661/ห้อง (รวมภาษี) ≈ ฿2,220/คน · จ่าย 25 ธ.ค. · ยกเลิกฟรีก่อน 27 ธ.ค.',h:'เช็กอิน 15:00–24:00 · เอาต์ 11:00',pk:'จอดฟรี เข้าออกได้ตลอด',q:'たびのホテル飛騨高山',bk:'จองแล้ว'})+
+ opt({n:'คืน 30 ธ.ค. · ひるがの高原 ペンション ミルキーハウス (Pension Milky House)',star:true,d:'ห้องทวินมีลอฟต์ 25 ตร.ม. พัก 3 คน — 2 คนนอนเตียงข้างล่าง 1 คนนอนบนลอฟต์ (ปีนบันได) · เดินไปลานฮิรุกาโนะ ~6 นาที · ห้องอาบน้ำแบบจองเวลาใช้ส่วนตัว · รีวิว 8.6',p:'฿6,174/ห้อง ไม่รวมอาหาร ≈ ฿2,058/คน · จ่าย 20 ธ.ค. · ยกเลิกฟรีก่อน 22 ธ.ค.',h:'เช็กอิน 15:00–22:30 · เอาต์ 7:00–10:00',pk:'จอดฟรี',q:'ペンション ミルキーハウス ひるがの',bk:'จองแล้ว'})+
+ '<p class="txt">💡 ภาษีที่พักทาคายามะ ¥100–300/คน/คืน จ่ายที่โรงแรม Tabino · Milky House อยู่ในเมืองกุโจ (ไม่ใช่ทาคายามะ)</p><h3 class="ttl" style="font-size:15px">✉️ ข้อความส่งถาม Milky House</h3><div class="jp" id="jpMsg">'+JP+'</div><button class="cbtn" data-copy="jpMsg">📋 คัดลอกภาษาญี่ปุ่น</button><div class="jp" style="margin-top:6px">'+TH+'</div>';}},
+{id:'s-drive',t:'🚗 การเดินทาง',f:function(){
+ return '<p class="txt"><b>รถ:</b> Toyota Rent a Car 三河安城新幹線口 · รับ 29 ธ.ค. 08:00 · คืน 31 ธ.ค. ก่อน 20:00 · ร้านเปิด 8–20 ทุกวัน (อีกสาขา 新安城駅前 วันที่ 31 ปิด 18:00)</p>'+
+ '<div class="tbl"><table><tr><th>ช่วง</th><th>เส้นทาง</th><th class="r">ค่าทางด่วน*</th></tr>'+
+ '<tr><td>วัน 1</td><td>豊田IC→一宮JCT→郡上八幡IC→飛騨清見IC→高山IC</td><td class="r">'+y(5000)+'</td></tr>'+
+ '<tr><td>วัน 2</td><td>高山IC→ひるがの高原SA スマートIC</td><td class="r">'+y(900)+'</td></tr>'+
+ '<tr><td>วัน 3</td><td>ひるがの SIC→白川郷IC→一宮JCT→豊田IC</td><td class="r">'+y(5200)+'</td></tr></table></div><p class="txt">*ประมาณจากระยะทาง × เรต NEXCO — เช็กแม่นที่ <a href="https://www.driveplaza.com/" target="_blank" rel="noopener">driveplaza ↗</a> · 飛騨清見IC–高山IC ฟรี</p>'+
+ '<h3 class="ttl" style="font-size:15px">⛽ จุดแวะ</h3><ul class="clean"><li><b>ひるがの高原SA</b> — SA สูงสุดในญี่ปุ่น · FamilyMart + ปั๊ม 24 ชม. (ฝั่งขาลง) · ร้าน 8–20 น.</li><li>เติมน้ำมันเต็มที่ทาคายามะก่อนขึ้นเขาทุกวัน (บนเขาปั๊มน้อย)</li><li>น้ำมันกิฟุ ~¥170/ลิตร (ข้อมูลกลางปี 2026)</li></ul>'+
+ '<h3 class="ttl" style="font-size:15px">❄️ ทิปขับบนหิมะ</h3><ul class="clean"><li>ยางสตัดเลสเท่านั้น · ถ้าเจอป้าย <b>チェーン規制</b> ต้องใส่โซ่แม้มียางหิมะ</li><li>ออกตัว/เบรก/เลี้ยวนุ่มๆ เว้นระยะ 2–3 เท่าปกติ</li><li>สะพาน อุโมงค์ทางออก ทางเงา = น้ำแข็งดำ (ใสมองไม่เห็น)</li><li>จอดค้างคืน: ยกที่ปัดน้ำฝนขึ้น ไม่ดึงเบรกมือถ้าอากาศติดลบมาก (เข้าเกียร์ P แทน)</li><li>เคลียร์หิมะบนหลังคาก่อนออก</li><li>ช่วงหิมะหนัก ทางด่วนอาจปิดล่วงหน้า → เช็ก <a href="https://www.c-nexco.co.jp/" target="_blank" rel="noopener">NEXCO中日本</a> ก่อนออกทุกเช้า</li></ul>'+
+ '<h3 class="ttl" style="font-size:15px">🧭 MAPCODE</h3><p class="txt">หาจากแหล่งจริงไม่เจอ จึงไม่ใส่ · ใช้วิธีพิมพ์ <b>เบอร์โทร</b> ร้าน/สถานที่ลงนาวิรถ (ญี่ปุ่นค้นด้วยเบอร์ได้) หรือเปิด Google Maps บนมือถือแทน · ถ้าอยากใช้ MAPCODE: เมนูนาวิ “マップコード” → ใส่ตัวเลข</p>'+
+ '<h3 class="ttl" style="font-size:15px">🚌 ถ้าไม่มีรถ</h3><div class="tbl"><table><tr><th>ช่วง</th><th class="r">ต่อคน</th></tr><tr><td>นาโกย่า → ทาคายามะ (บัส 名鉄/濃飛)</td><td class="r">'+y(3600)+'</td></tr><tr><td>ทาคายามะ → ชิราคาวาโกะ (บัส 濃飛)</td><td class="r">'+y(2800)+'–'+y(3300)+'</td></tr><tr><td>ไปลานสกี</td><td class="r">ไม่มีบัสตรงที่สะดวก</td></tr></table></div>';}},
+{id:'s-ski',t:'🏂 ลิฟต์ + เช่าอุปกรณ์',f:function(){
+ return '<p class="txt">ราคาฤดู 2026–27 จากเว็บทางการ (ฮิรุกาโนะ) · ไม่มีส่วนลดคนอยู่ญี่ปุ่นที่ลานนี้</p><div class="tbl"><table><tr><th>ฮิรุกาโนะ (ผู้ใหญ่)</th><th class="r">ราคา</th></tr>'+
+ [['1 วัน (รวมค่าเข้า)',5200],['ครึ่งเช้า 8:00–12:00',4900],['บ่าย 12:00–16:30',4000],['Fast Pass 1 วัน (80 ใบ)',7200],['ลิฟต์คู่อย่างเดียว (วันหยุด)',2000],['ค่าเข้าลาน (ถ้าไม่ซื้อลิฟต์)',1000],['ที่จอด/คัน',1000]].map(function(r){return '<tr><td>'+r[0]+'</td><td class="r">'+y(r[1])+'</td></tr>';}).join('')+
+ '</table></div><div class="tbl"><table><tr><th>เช่าอุปกรณ์ (ผู้ใหญ่)</th><th class="r">ราคา</th></tr>'+
+ [['บอร์ด+บูต',6500],['บอร์ดอย่างเดียว',4000],['บูตอย่างเดียว',3500],['ชุด (เสื้อ+กางเกง)',5500],['หมวกกันน็อก',1000],['ฟูลเซ็ต (บอร์ด บูต ชุด ถุงมือ แว่น)',13000]].map(function(r){return '<tr><td>'+r[0]+'</td><td class="r">'+y(r[1])+'</td></tr>';}).join('')+
+ '</table></div><ul class="clean"><li>ส่วนลด: เช่าตอนบ่าย −¥500 · ร้านเช่าเปิด 7:30 (วันหยุด)</li><li>จองล่วงหน้า: สมัครฟรี ชำระบัตรเครดิต ภายใน 12:00 วันก่อน → ได้ QR โชว์ที่เคาน์เตอร์</li><li><b>ต้องกรอก/แสดง:</b> บัตรมีรูป (พาสปอร์ต) · ส่วนสูง น้ำหนัก ไซซ์เท้า (ซม.) · ขาหน้า (regular/goofy)</li><li>คลาส: JSBA 90 นาที '+y(6000)+' / 180 นาที '+y(11500)+' · SIA กลุ่มครึ่งวัน '+y(5000)+' เต็มวัน '+y(9000)+'</li></ul>';}},
+{id:'s-food',t:'🍜 อาหาร',f:function(){
+ return '<ul class="clean"><li>ทุกร้านในแผนไม่ต้องจอง — ไปก่อนเวลาเปิด/ก่อน 18:00 จะไม่ต้องรอนาน</li><li>ร้านที่<b>หยุดช่วงทริป</b>: 坂口屋 + 京や + 麺屋しらかわ (อังคาร=29), 新橋亭 กุโจ (28 ธ.ค.–4 ม.ค.), 甚五郎 (31 ธ.ค.)</li><li>คืน 30 แถวฮิรุกาโนะร้านน้อยมาก — ถามเพนชั่น/ซื้อเสบียงไว้ · 31 ธ.ค. ร้านปิดเร็ว มีคอนบีนิ/SA สำรอง</li><li>ของกินประจำถิ่น: เนื้อฮิดะ · โฮบะมิโซะ (朴葉味噌) · ราเมงทาคายามะ · เคจัง (鶏ちゃん ไก่ผัดซอส) · โซบะกุโจ</li></ul>';}},
+{id:'s-gift',t:'🎁 ของฝาก',f:function(){
+ return '<ul class="clean"><li>ชูครีมนมฮิรุกาโนะ — ひるがの高原SA (หมดเร็ววันหยุด)</li><li>ราเมงทาคายามะแบบซื้อกลับ — 甚五郎らーめん</li><li>ตุ๊กตาซารุโบโบะ (さるぼぼ) เครื่องรางทาคายามะ</li><li>สาเกจากโรงในเมืองเก่าทาคายามะ / ชิราคาวาโกะ (今藤商店 มีโดบุโรคุ)</li><li>朴葉味噌 ชุดซอสมิโซะบนใบไม้</li></ul>';}},
+{id:'s-etc',t:'💡 อื่นๆ',f:function(){
+ return '<ul class="clean"><li>ไลท์อัพชิราคาวาโกะหน้าหนาวจัดแค่บางวันใน ม.ค.–ก.พ. และต้องจอง — ไม่ตรงทริปนี้</li><li>ชิราคาวาโกะตั้งแต่ ธ.ค. 2026 รถบัสกรุ๊ปต้องจองที่จอด (รถเก๋งไม่ต้อง)</li><li>31 ธ.ค. ร้านปิดเร็ว + รถติดขากลับ — ซื้อน้ำ/ขนมตุนไว้ในรถ</li><li>ซิมหรือ eSIM ญี่ปุ่นสำหรับนาวิ</li><li>ฉุกเฉิน: 110 ตำรวจ · 119 รถพยาบาล/ไฟ · ประกันรถเช่าโทรตามบัตรในรถ</li></ul>';}},
+{id:'s-check',t:'✅ เช็กลิสต์ก่อนเดินทาง',f:function(){return checklist(CHECK_PRE,'sk_pre');}}
+];
+
+var moreEl=document.getElementById('more'),moreBtn=document.getElementById('moreBtn'),moreBuilt=false;
+function buildMore(){
+  if(moreBuilt)return;moreBuilt=true;
+  moreEl.innerHTML=SECTIONS.map(function(s,i){return '<section class="box" id="'+s.id+'" data-i="'+i+'"><button class="ihead"><span class="nm">'+s.t+'</span><span class="chev">›</span></button><div class="ibody"></div></section>';}).join('');
+}
+function openSec(sec){
+  var b=sec.querySelector('.ibody');
+  if(!b.getAttribute('data-built')){b.innerHTML=SECTIONS[+sec.getAttribute('data-i')].f();b.setAttribute('data-built','1');}
+  sec.classList.add('open');
+}
+function showMore(){buildMore();moreEl.classList.add('show');moreBtn.setAttribute('aria-expanded','true');moreBtn.textContent='📂 ข้อมูลเพิ่มเติม (เปิดอยู่)';}
+moreBtn.addEventListener('click',function(){
+  if(moreEl.classList.contains('show')){moreEl.classList.remove('show');moreBtn.setAttribute('aria-expanded','false');moreBtn.textContent='📂 ข้อมูลเพิ่มเติม';}
+  else showMore();
+});
+moreEl.addEventListener('click',function(e){
+  var ih=e.target.closest('.ihead');
+  if(ih&&ih.parentNode.classList.contains('box')){var s=ih.parentNode;if(s.classList.contains('open'))s.classList.remove('open');else openSec(s);return;}
+  var cp=e.target.closest('[data-copy]');
+  if(cp){var t=document.getElementById(cp.getAttribute('data-copy')).textContent;
+    var done=function(){cp.textContent='✅ คัดลอกแล้ว';};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallback(t);done();});}else{fallback(t);done();}
+    return;}
+  if(e.target.id==='cmpBtn'){var c=document.getElementById('cmp');
+    if(!c.innerHTML){var carPP=CAR_PP,busPP=3600*2+2800*2;
+      c.innerHTML='<div class="cmp"><div><b>🚗 มีรถ</b><div class="big">≈ '+y(carPP)+'</div>ต่อคน · กลุ่ม ≈ '+y(carPP*3)+'<br><small>รถ+ยางหิมะ+4WD+ทางด่วน+น้ำมัน+ที่จอด</small></div><div><b>🚌 ไม่มีรถ</b><div class="big">≈ '+y(busPP)+'</div>ต่อคน · กลุ่ม ≈ '+y(busPP*3)+'<br><small>บัสนาโกย่า⇄ทาคายามะ + ทาคายามะ⇄ชิราคาวาโกะ (ประมาณ · ไม่รวมอันโจ⇄นาโกย่า และไปลานสกี)</small></div></div>'+
+      '<p class="txt"><b>มีรถ ✅</b> ไปลานสกี+กุโจ+ชิราคาวาโกะได้ใน 3 วัน · ขนอุปกรณ์สะดวก · ไม่ผูกตารางบัส (ปีใหม่บัสเต็ม)<br><b>มีรถ ⚠️</b> ขับหิมะครั้งแรกเสี่ยง · ต้องขอยางหิมะ · คนขับเหนื่อย</p><p class="txt"><b>ไม่มีรถ ✅</b> ถูกกว่า ไม่เครียดเรื่องถนน<br><b>ไม่มีรถ ⚠️</b> ไปลานสกีลำบากมาก · ตัดกุโจ · ต้องจองบัสล่วงหน้า</p>';}
+    c.classList.toggle('hide');}
+});
+moreEl.addEventListener('change',function(e){
+  var t=e.target;if(t.type!=='checkbox')return;
+  var k=t.getAttribute('data-key'),s={};try{s=JSON.parse(ls(k)||'{}')||{};}catch(err){}
+  if(t.checked)s[t.getAttribute('data-id')]=1;else delete s[t.getAttribute('data-id')];
+  ls(k,JSON.stringify(s));t.parentNode.classList.toggle('done',t.checked);
+});
+function fallback(t){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(a);}
+
+/* ---------- menu ---------- */
+document.querySelector('.menu').addEventListener('click',function(e){
+  var b=e.target.closest('button[data-go]');if(!b)return;var id=b.getAttribute('data-go');
+  if(id.indexOf('s-')===0){showMore();openSec(document.getElementById(id));}
+  var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+});
+})();
+</script>
+</body>
+</html>
