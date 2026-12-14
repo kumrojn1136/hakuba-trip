@@ -4,3 +4,7 @@
 
 ## Deploy
 GitHub Pages: Settings → Pages → Source: `main` branch, `/ (root)`
+
+## ทริปอื่นในโฟลเดอร์ย่อย
+- `shirakawago/` — ชิราคาวาโกะ + สโนบอร์ด 28–31 ธ.ค.
+- `newyear-roadtrip/` — โร้ดทริปปีใหม่ ชิโกกุ–คิวชู–ฮิโรชิมะ 26 ธ.ค.–4 ม.ค.
